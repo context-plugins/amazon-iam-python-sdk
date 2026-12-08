@@ -1,0 +1,2510 @@
+from . import enums
+from .accept_delegation_request_request import AcceptDelegationRequestRequest, AcceptDelegationRequestRequestDict
+from .access_denied_exception import AccessDeniedException, AccessDeniedExceptionDict
+from .access_denied_exception_error import AccessDeniedExceptionError, AccessDeniedExceptionErrorDict
+from .access_detail import AccessDetail, AccessDetailDict
+from .access_key import AccessKey, AccessKeyDict
+from .access_key_last_used import AccessKeyLastUsed, AccessKeyLastUsedDict
+from .access_key_metadata import AccessKeyMetadata, AccessKeyMetadataDict
+from .account_not_management_or_delegated_administrator_exception import (
+    AccountNotManagementOrDelegatedAdministratorException,
+    AccountNotManagementOrDelegatedAdministratorExceptionDict,
+)
+from .account_not_management_or_delegated_administrator_exception_error import (
+    AccountNotManagementOrDelegatedAdministratorExceptionError,
+    AccountNotManagementOrDelegatedAdministratorExceptionErrorDict,
+)
+from .acquire_role_request import AcquireRoleRequest, AcquireRoleRequestDict
+from .acquire_role_response import AcquireRoleResponse, AcquireRoleResponseDict
+from .action_accept_delegation_request_request import (
+    ActionAcceptDelegationRequestRequest,
+    ActionAcceptDelegationRequestRequestDict,
+)
+from .action_acquire_role_request import ActionAcquireRoleRequest, ActionAcquireRoleRequestDict
+from .action_add_client_id_to_open_id_connect_provider_request import (
+    ActionAddClientIdToOpenIdConnectProviderRequest,
+    ActionAddClientIdToOpenIdConnectProviderRequestDict,
+)
+from .action_add_role_to_instance_profile_request import (
+    ActionAddRoleToInstanceProfileRequest,
+    ActionAddRoleToInstanceProfileRequestDict,
+)
+from .action_add_user_to_group_request import ActionAddUserToGroupRequest, ActionAddUserToGroupRequestDict
+from .action_associate_delegation_request_request import (
+    ActionAssociateDelegationRequestRequest,
+    ActionAssociateDelegationRequestRequestDict,
+)
+from .action_assume_role_request import ActionAssumeRoleRequest, ActionAssumeRoleRequestDict
+from .action_assume_role_with_saml_request import ActionAssumeRoleWithSamlRequest, ActionAssumeRoleWithSamlRequestDict
+from .action_assume_role_with_web_identity_request import (
+    ActionAssumeRoleWithWebIdentityRequest,
+    ActionAssumeRoleWithWebIdentityRequestDict,
+)
+from .action_assume_root_request import ActionAssumeRootRequest, ActionAssumeRootRequestDict
+from .action_attach_group_policy_request import ActionAttachGroupPolicyRequest, ActionAttachGroupPolicyRequestDict
+from .action_attach_role_policy_request import ActionAttachRolePolicyRequest, ActionAttachRolePolicyRequestDict
+from .action_attach_user_policy_request import ActionAttachUserPolicyRequest, ActionAttachUserPolicyRequestDict
+from .action_change_password_request import ActionChangePasswordRequest, ActionChangePasswordRequestDict
+from .action_create_access_key_request import ActionCreateAccessKeyRequest, ActionCreateAccessKeyRequestDict
+from .action_create_account_alias_request import ActionCreateAccountAliasRequest, ActionCreateAccountAliasRequestDict
+from .action_create_delegation_request_request import (
+    ActionCreateDelegationRequestRequest,
+    ActionCreateDelegationRequestRequestDict,
+)
+from .action_create_group_request import ActionCreateGroupRequest, ActionCreateGroupRequestDict
+from .action_create_instance_profile_request import (
+    ActionCreateInstanceProfileRequest,
+    ActionCreateInstanceProfileRequestDict,
+)
+from .action_create_login_profile_request import ActionCreateLoginProfileRequest, ActionCreateLoginProfileRequestDict
+from .action_create_open_id_connect_provider_request import (
+    ActionCreateOpenIdConnectProviderRequest,
+    ActionCreateOpenIdConnectProviderRequestDict,
+)
+from .action_create_policy_request import ActionCreatePolicyRequest, ActionCreatePolicyRequestDict
+from .action_create_policy_version_request import ActionCreatePolicyVersionRequest, ActionCreatePolicyVersionRequestDict
+from .action_create_role_request import ActionCreateRoleRequest, ActionCreateRoleRequestDict
+from .action_create_saml_provider_request import ActionCreateSamlProviderRequest, ActionCreateSamlProviderRequestDict
+from .action_create_service_linked_role_request import (
+    ActionCreateServiceLinkedRoleRequest,
+    ActionCreateServiceLinkedRoleRequestDict,
+)
+from .action_create_service_specific_credential_request import (
+    ActionCreateServiceSpecificCredentialRequest,
+    ActionCreateServiceSpecificCredentialRequestDict,
+)
+from .action_create_user_request import ActionCreateUserRequest, ActionCreateUserRequestDict
+from .action_create_virtual_mfa_device_request import (
+    ActionCreateVirtualMfaDeviceRequest,
+    ActionCreateVirtualMfaDeviceRequestDict,
+)
+from .action_deactivate_mfa_device_request import ActionDeactivateMfaDeviceRequest, ActionDeactivateMfaDeviceRequestDict
+from .action_decode_authorization_message_request import (
+    ActionDecodeAuthorizationMessageRequest,
+    ActionDecodeAuthorizationMessageRequestDict,
+)
+from .action_delete_access_key_request import ActionDeleteAccessKeyRequest, ActionDeleteAccessKeyRequestDict
+from .action_delete_account_alias_request import ActionDeleteAccountAliasRequest, ActionDeleteAccountAliasRequestDict
+from .action_delete_account_password_policy_request import (
+    ActionDeleteAccountPasswordPolicyRequest,
+    ActionDeleteAccountPasswordPolicyRequestDict,
+)
+from .action_delete_group_policy_request import ActionDeleteGroupPolicyRequest, ActionDeleteGroupPolicyRequestDict
+from .action_delete_group_request import ActionDeleteGroupRequest, ActionDeleteGroupRequestDict
+from .action_delete_instance_profile_request import (
+    ActionDeleteInstanceProfileRequest,
+    ActionDeleteInstanceProfileRequestDict,
+)
+from .action_delete_login_profile_request import ActionDeleteLoginProfileRequest, ActionDeleteLoginProfileRequestDict
+from .action_delete_open_id_connect_provider_request import (
+    ActionDeleteOpenIdConnectProviderRequest,
+    ActionDeleteOpenIdConnectProviderRequestDict,
+)
+from .action_delete_policy_request import ActionDeletePolicyRequest, ActionDeletePolicyRequestDict
+from .action_delete_policy_version_request import ActionDeletePolicyVersionRequest, ActionDeletePolicyVersionRequestDict
+from .action_delete_role_permissions_boundary_request import (
+    ActionDeleteRolePermissionsBoundaryRequest,
+    ActionDeleteRolePermissionsBoundaryRequestDict,
+)
+from .action_delete_role_policy_request import ActionDeleteRolePolicyRequest, ActionDeleteRolePolicyRequestDict
+from .action_delete_role_request import ActionDeleteRoleRequest, ActionDeleteRoleRequestDict
+from .action_delete_saml_provider_request import ActionDeleteSamlProviderRequest, ActionDeleteSamlProviderRequestDict
+from .action_delete_server_certificate_request import (
+    ActionDeleteServerCertificateRequest,
+    ActionDeleteServerCertificateRequestDict,
+)
+from .action_delete_service_linked_role_request import (
+    ActionDeleteServiceLinkedRoleRequest,
+    ActionDeleteServiceLinkedRoleRequestDict,
+)
+from .action_delete_service_specific_credential_request import (
+    ActionDeleteServiceSpecificCredentialRequest,
+    ActionDeleteServiceSpecificCredentialRequestDict,
+)
+from .action_delete_signing_certificate_request import (
+    ActionDeleteSigningCertificateRequest,
+    ActionDeleteSigningCertificateRequestDict,
+)
+from .action_delete_ssh_public_key_request import ActionDeleteSshPublicKeyRequest, ActionDeleteSshPublicKeyRequestDict
+from .action_delete_user_permissions_boundary_request import (
+    ActionDeleteUserPermissionsBoundaryRequest,
+    ActionDeleteUserPermissionsBoundaryRequestDict,
+)
+from .action_delete_user_policy_request import ActionDeleteUserPolicyRequest, ActionDeleteUserPolicyRequestDict
+from .action_delete_user_request import ActionDeleteUserRequest, ActionDeleteUserRequestDict
+from .action_delete_virtual_mfa_device_request import (
+    ActionDeleteVirtualMfaDeviceRequest,
+    ActionDeleteVirtualMfaDeviceRequestDict,
+)
+from .action_detach_group_policy_request import ActionDetachGroupPolicyRequest, ActionDetachGroupPolicyRequestDict
+from .action_detach_role_policy_request import ActionDetachRolePolicyRequest, ActionDetachRolePolicyRequestDict
+from .action_detach_user_policy_request import ActionDetachUserPolicyRequest, ActionDetachUserPolicyRequestDict
+from .action_disable_organizations_root_credentials_management_request import (
+    ActionDisableOrganizationsRootCredentialsManagementRequest,
+    ActionDisableOrganizationsRootCredentialsManagementRequestDict,
+)
+from .action_disable_organizations_root_sessions_request import (
+    ActionDisableOrganizationsRootSessionsRequest,
+    ActionDisableOrganizationsRootSessionsRequestDict,
+)
+from .action_disable_outbound_web_identity_federation_request import (
+    ActionDisableOutboundWebIdentityFederationRequest,
+    ActionDisableOutboundWebIdentityFederationRequestDict,
+)
+from .action_enable_mfa_device_request import ActionEnableMfaDeviceRequest, ActionEnableMfaDeviceRequestDict
+from .action_enable_organizations_root_credentials_management_request import (
+    ActionEnableOrganizationsRootCredentialsManagementRequest,
+    ActionEnableOrganizationsRootCredentialsManagementRequestDict,
+)
+from .action_enable_organizations_root_sessions_request import (
+    ActionEnableOrganizationsRootSessionsRequest,
+    ActionEnableOrganizationsRootSessionsRequestDict,
+)
+from .action_enable_outbound_web_identity_federation_request import (
+    ActionEnableOutboundWebIdentityFederationRequest,
+    ActionEnableOutboundWebIdentityFederationRequestDict,
+)
+from .action_generate_credential_report_request import (
+    ActionGenerateCredentialReportRequest,
+    ActionGenerateCredentialReportRequestDict,
+)
+from .action_generate_organizations_access_report_request import (
+    ActionGenerateOrganizationsAccessReportRequest,
+    ActionGenerateOrganizationsAccessReportRequestDict,
+)
+from .action_generate_service_last_accessed_details_request import (
+    ActionGenerateServiceLastAccessedDetailsRequest,
+    ActionGenerateServiceLastAccessedDetailsRequestDict,
+)
+from .action_get_access_key_info_request import ActionGetAccessKeyInfoRequest, ActionGetAccessKeyInfoRequestDict
+from .action_get_access_key_last_used_request import (
+    ActionGetAccessKeyLastUsedRequest,
+    ActionGetAccessKeyLastUsedRequestDict,
+)
+from .action_get_account_authorization_details_request import (
+    ActionGetAccountAuthorizationDetailsRequest,
+    ActionGetAccountAuthorizationDetailsRequestDict,
+)
+from .action_get_account_password_policy_request import (
+    ActionGetAccountPasswordPolicyRequest,
+    ActionGetAccountPasswordPolicyRequestDict,
+)
+from .action_get_account_properties_request import (
+    ActionGetAccountPropertiesRequest,
+    ActionGetAccountPropertiesRequestDict,
+)
+from .action_get_account_summary_request import ActionGetAccountSummaryRequest, ActionGetAccountSummaryRequestDict
+from .action_get_caller_identity_request import ActionGetCallerIdentityRequest, ActionGetCallerIdentityRequestDict
+from .action_get_context_keys_for_custom_policy_request import (
+    ActionGetContextKeysForCustomPolicyRequest,
+    ActionGetContextKeysForCustomPolicyRequestDict,
+)
+from .action_get_context_keys_for_principal_policy_request import (
+    ActionGetContextKeysForPrincipalPolicyRequest,
+    ActionGetContextKeysForPrincipalPolicyRequestDict,
+)
+from .action_get_credential_report_request import ActionGetCredentialReportRequest, ActionGetCredentialReportRequestDict
+from .action_get_delegated_access_token_request import (
+    ActionGetDelegatedAccessTokenRequest,
+    ActionGetDelegatedAccessTokenRequestDict,
+)
+from .action_get_delegation_request_request import (
+    ActionGetDelegationRequestRequest,
+    ActionGetDelegationRequestRequestDict,
+)
+from .action_get_federation_token_request import ActionGetFederationTokenRequest, ActionGetFederationTokenRequestDict
+from .action_get_group_policy_request import ActionGetGroupPolicyRequest, ActionGetGroupPolicyRequestDict
+from .action_get_group_request import ActionGetGroupRequest, ActionGetGroupRequestDict
+from .action_get_human_readable_summary_request import (
+    ActionGetHumanReadableSummaryRequest,
+    ActionGetHumanReadableSummaryRequestDict,
+)
+from .action_get_instance_profile_request import ActionGetInstanceProfileRequest, ActionGetInstanceProfileRequestDict
+from .action_get_login_profile_request import ActionGetLoginProfileRequest, ActionGetLoginProfileRequestDict
+from .action_get_mfa_device_request import ActionGetMfaDeviceRequest, ActionGetMfaDeviceRequestDict
+from .action_get_open_id_connect_provider_request import (
+    ActionGetOpenIdConnectProviderRequest,
+    ActionGetOpenIdConnectProviderRequestDict,
+)
+from .action_get_organizations_access_report_request import (
+    ActionGetOrganizationsAccessReportRequest,
+    ActionGetOrganizationsAccessReportRequestDict,
+)
+from .action_get_outbound_web_identity_federation_info_request import (
+    ActionGetOutboundWebIdentityFederationInfoRequest,
+    ActionGetOutboundWebIdentityFederationInfoRequestDict,
+)
+from .action_get_policy_request import ActionGetPolicyRequest, ActionGetPolicyRequestDict
+from .action_get_policy_version_request import ActionGetPolicyVersionRequest, ActionGetPolicyVersionRequestDict
+from .action_get_role_policy_request import ActionGetRolePolicyRequest, ActionGetRolePolicyRequestDict
+from .action_get_role_request import ActionGetRoleRequest, ActionGetRoleRequestDict
+from .action_get_role_template_version_request import (
+    ActionGetRoleTemplateVersionRequest,
+    ActionGetRoleTemplateVersionRequestDict,
+)
+from .action_get_saml_provider_request import ActionGetSamlProviderRequest, ActionGetSamlProviderRequestDict
+from .action_get_server_certificate_request import (
+    ActionGetServerCertificateRequest,
+    ActionGetServerCertificateRequestDict,
+)
+from .action_get_service_last_accessed_details_request import (
+    ActionGetServiceLastAccessedDetailsRequest,
+    ActionGetServiceLastAccessedDetailsRequestDict,
+)
+from .action_get_service_last_accessed_details_with_entities_request import (
+    ActionGetServiceLastAccessedDetailsWithEntitiesRequest,
+    ActionGetServiceLastAccessedDetailsWithEntitiesRequestDict,
+)
+from .action_get_service_linked_role_deletion_status_request import (
+    ActionGetServiceLinkedRoleDeletionStatusRequest,
+    ActionGetServiceLinkedRoleDeletionStatusRequestDict,
+)
+from .action_get_session_token_request import ActionGetSessionTokenRequest, ActionGetSessionTokenRequestDict
+from .action_get_ssh_public_key_request import ActionGetSshPublicKeyRequest, ActionGetSshPublicKeyRequestDict
+from .action_get_user_policy_request import ActionGetUserPolicyRequest, ActionGetUserPolicyRequestDict
+from .action_get_user_request import ActionGetUserRequest, ActionGetUserRequestDict
+from .action_get_web_identity_token_request import (
+    ActionGetWebIdentityTokenRequest,
+    ActionGetWebIdentityTokenRequestDict,
+)
+from .action_list_access_keys_request import ActionListAccessKeysRequest, ActionListAccessKeysRequestDict
+from .action_list_account_aliases_request import ActionListAccountAliasesRequest, ActionListAccountAliasesRequestDict
+from .action_list_attached_group_policies_request import (
+    ActionListAttachedGroupPoliciesRequest,
+    ActionListAttachedGroupPoliciesRequestDict,
+)
+from .action_list_attached_role_policies_request import (
+    ActionListAttachedRolePoliciesRequest,
+    ActionListAttachedRolePoliciesRequestDict,
+)
+from .action_list_attached_user_policies_request import (
+    ActionListAttachedUserPoliciesRequest,
+    ActionListAttachedUserPoliciesRequestDict,
+)
+from .action_list_delegation_requests_request import (
+    ActionListDelegationRequestsRequest,
+    ActionListDelegationRequestsRequestDict,
+)
+from .action_list_entities_for_policy_request import (
+    ActionListEntitiesForPolicyRequest,
+    ActionListEntitiesForPolicyRequestDict,
+)
+from .action_list_group_policies_request import ActionListGroupPoliciesRequest, ActionListGroupPoliciesRequestDict
+from .action_list_groups_for_user_request import ActionListGroupsForUserRequest, ActionListGroupsForUserRequestDict
+from .action_list_groups_request import ActionListGroupsRequest, ActionListGroupsRequestDict
+from .action_list_instance_profile_tags_request import (
+    ActionListInstanceProfileTagsRequest,
+    ActionListInstanceProfileTagsRequestDict,
+)
+from .action_list_instance_profiles_for_role_request import (
+    ActionListInstanceProfilesForRoleRequest,
+    ActionListInstanceProfilesForRoleRequestDict,
+)
+from .action_list_instance_profiles_request import (
+    ActionListInstanceProfilesRequest,
+    ActionListInstanceProfilesRequestDict,
+)
+from .action_list_mfa_device_tags_request import ActionListMfaDeviceTagsRequest, ActionListMfaDeviceTagsRequestDict
+from .action_list_mfa_devices_request import ActionListMfaDevicesRequest, ActionListMfaDevicesRequestDict
+from .action_list_open_id_connect_provider_tags_request import (
+    ActionListOpenIdConnectProviderTagsRequest,
+    ActionListOpenIdConnectProviderTagsRequestDict,
+)
+from .action_list_open_id_connect_providers_request import (
+    ActionListOpenIdConnectProvidersRequest,
+    ActionListOpenIdConnectProvidersRequestDict,
+)
+from .action_list_organizations_features_request import (
+    ActionListOrganizationsFeaturesRequest,
+    ActionListOrganizationsFeaturesRequestDict,
+)
+from .action_list_policies_granting_service_access_request import (
+    ActionListPoliciesGrantingServiceAccessRequest,
+    ActionListPoliciesGrantingServiceAccessRequestDict,
+)
+from .action_list_policies_request import ActionListPoliciesRequest, ActionListPoliciesRequestDict
+from .action_list_policy_tags_request import ActionListPolicyTagsRequest, ActionListPolicyTagsRequestDict
+from .action_list_policy_versions_request import ActionListPolicyVersionsRequest, ActionListPolicyVersionsRequestDict
+from .action_list_role_policies_request import ActionListRolePoliciesRequest, ActionListRolePoliciesRequestDict
+from .action_list_role_tags_request import ActionListRoleTagsRequest, ActionListRoleTagsRequestDict
+from .action_list_roles_request import ActionListRolesRequest, ActionListRolesRequestDict
+from .action_list_saml_provider_tags_request import (
+    ActionListSamlProviderTagsRequest,
+    ActionListSamlProviderTagsRequestDict,
+)
+from .action_list_saml_providers_request import ActionListSamlProvidersRequest, ActionListSamlProvidersRequestDict
+from .action_list_server_certificate_tags_request import (
+    ActionListServerCertificateTagsRequest,
+    ActionListServerCertificateTagsRequestDict,
+)
+from .action_list_server_certificates_request import (
+    ActionListServerCertificatesRequest,
+    ActionListServerCertificatesRequestDict,
+)
+from .action_list_service_specific_credentials_request import (
+    ActionListServiceSpecificCredentialsRequest,
+    ActionListServiceSpecificCredentialsRequestDict,
+)
+from .action_list_signing_certificates_request import (
+    ActionListSigningCertificatesRequest,
+    ActionListSigningCertificatesRequestDict,
+)
+from .action_list_ssh_public_keys_request import ActionListSshPublicKeysRequest, ActionListSshPublicKeysRequestDict
+from .action_list_user_policies_request import ActionListUserPoliciesRequest, ActionListUserPoliciesRequestDict
+from .action_list_user_tags_request import ActionListUserTagsRequest, ActionListUserTagsRequestDict
+from .action_list_users_request import ActionListUsersRequest, ActionListUsersRequestDict
+from .action_list_virtual_mfa_devices_request import (
+    ActionListVirtualMfaDevicesRequest,
+    ActionListVirtualMfaDevicesRequestDict,
+)
+from .action_put_account_properties_request import (
+    ActionPutAccountPropertiesRequest,
+    ActionPutAccountPropertiesRequestDict,
+)
+from .action_put_group_policy_request import ActionPutGroupPolicyRequest, ActionPutGroupPolicyRequestDict
+from .action_put_role_permissions_boundary_request import (
+    ActionPutRolePermissionsBoundaryRequest,
+    ActionPutRolePermissionsBoundaryRequestDict,
+)
+from .action_put_role_policy_request import ActionPutRolePolicyRequest, ActionPutRolePolicyRequestDict
+from .action_put_user_permissions_boundary_request import (
+    ActionPutUserPermissionsBoundaryRequest,
+    ActionPutUserPermissionsBoundaryRequestDict,
+)
+from .action_put_user_policy_request import ActionPutUserPolicyRequest, ActionPutUserPolicyRequestDict
+from .action_reject_delegation_request_request import (
+    ActionRejectDelegationRequestRequest,
+    ActionRejectDelegationRequestRequestDict,
+)
+from .action_remove_client_id_from_open_id_connect_provider_request import (
+    ActionRemoveClientIdFromOpenIdConnectProviderRequest,
+    ActionRemoveClientIdFromOpenIdConnectProviderRequestDict,
+)
+from .action_remove_role_from_instance_profile_request import (
+    ActionRemoveRoleFromInstanceProfileRequest,
+    ActionRemoveRoleFromInstanceProfileRequestDict,
+)
+from .action_remove_user_from_group_request import (
+    ActionRemoveUserFromGroupRequest,
+    ActionRemoveUserFromGroupRequestDict,
+)
+from .action_reset_service_specific_credential_request import (
+    ActionResetServiceSpecificCredentialRequest,
+    ActionResetServiceSpecificCredentialRequestDict,
+)
+from .action_resync_mfa_device_request import ActionResyncMfaDeviceRequest, ActionResyncMfaDeviceRequestDict
+from .action_send_delegation_token_request import ActionSendDelegationTokenRequest, ActionSendDelegationTokenRequestDict
+from .action_set_default_policy_version_request import (
+    ActionSetDefaultPolicyVersionRequest,
+    ActionSetDefaultPolicyVersionRequestDict,
+)
+from .action_set_security_token_service_preferences_request import (
+    ActionSetSecurityTokenServicePreferencesRequest,
+    ActionSetSecurityTokenServicePreferencesRequestDict,
+)
+from .action_simulate_custom_policy_request import (
+    ActionSimulateCustomPolicyRequest,
+    ActionSimulateCustomPolicyRequestDict,
+)
+from .action_simulate_principal_policy_request import (
+    ActionSimulatePrincipalPolicyRequest,
+    ActionSimulatePrincipalPolicyRequestDict,
+)
+from .action_tag_instance_profile_request import ActionTagInstanceProfileRequest, ActionTagInstanceProfileRequestDict
+from .action_tag_mfa_device_request import ActionTagMfaDeviceRequest, ActionTagMfaDeviceRequestDict
+from .action_tag_open_id_connect_provider_request import (
+    ActionTagOpenIdConnectProviderRequest,
+    ActionTagOpenIdConnectProviderRequestDict,
+)
+from .action_tag_policy_request import ActionTagPolicyRequest, ActionTagPolicyRequestDict
+from .action_tag_role_request import ActionTagRoleRequest, ActionTagRoleRequestDict
+from .action_tag_saml_provider_request import ActionTagSamlProviderRequest, ActionTagSamlProviderRequestDict
+from .action_tag_server_certificate_request import (
+    ActionTagServerCertificateRequest,
+    ActionTagServerCertificateRequestDict,
+)
+from .action_tag_user_request import ActionTagUserRequest, ActionTagUserRequestDict
+from .action_untag_instance_profile_request import (
+    ActionUntagInstanceProfileRequest,
+    ActionUntagInstanceProfileRequestDict,
+)
+from .action_untag_mfa_device_request import ActionUntagMfaDeviceRequest, ActionUntagMfaDeviceRequestDict
+from .action_untag_open_id_connect_provider_request import (
+    ActionUntagOpenIdConnectProviderRequest,
+    ActionUntagOpenIdConnectProviderRequestDict,
+)
+from .action_untag_policy_request import ActionUntagPolicyRequest, ActionUntagPolicyRequestDict
+from .action_untag_role_request import ActionUntagRoleRequest, ActionUntagRoleRequestDict
+from .action_untag_saml_provider_request import ActionUntagSamlProviderRequest, ActionUntagSamlProviderRequestDict
+from .action_untag_server_certificate_request import (
+    ActionUntagServerCertificateRequest,
+    ActionUntagServerCertificateRequestDict,
+)
+from .action_untag_user_request import ActionUntagUserRequest, ActionUntagUserRequestDict
+from .action_update_access_key_request import ActionUpdateAccessKeyRequest, ActionUpdateAccessKeyRequestDict
+from .action_update_account_password_policy_request import (
+    ActionUpdateAccountPasswordPolicyRequest,
+    ActionUpdateAccountPasswordPolicyRequestDict,
+)
+from .action_update_assume_role_policy_request import (
+    ActionUpdateAssumeRolePolicyRequest,
+    ActionUpdateAssumeRolePolicyRequestDict,
+)
+from .action_update_delegation_request_request import (
+    ActionUpdateDelegationRequestRequest,
+    ActionUpdateDelegationRequestRequestDict,
+)
+from .action_update_group_request import ActionUpdateGroupRequest, ActionUpdateGroupRequestDict
+from .action_update_login_profile_request import ActionUpdateLoginProfileRequest, ActionUpdateLoginProfileRequestDict
+from .action_update_open_id_connect_provider_thumbprint_request import (
+    ActionUpdateOpenIdConnectProviderThumbprintRequest,
+    ActionUpdateOpenIdConnectProviderThumbprintRequestDict,
+)
+from .action_update_role_description_request import (
+    ActionUpdateRoleDescriptionRequest,
+    ActionUpdateRoleDescriptionRequestDict,
+)
+from .action_update_role_request import ActionUpdateRoleRequest, ActionUpdateRoleRequestDict
+from .action_update_saml_provider_request import ActionUpdateSamlProviderRequest, ActionUpdateSamlProviderRequestDict
+from .action_update_server_certificate_request import (
+    ActionUpdateServerCertificateRequest,
+    ActionUpdateServerCertificateRequestDict,
+)
+from .action_update_service_specific_credential_request import (
+    ActionUpdateServiceSpecificCredentialRequest,
+    ActionUpdateServiceSpecificCredentialRequestDict,
+)
+from .action_update_signing_certificate_request import (
+    ActionUpdateSigningCertificateRequest,
+    ActionUpdateSigningCertificateRequestDict,
+)
+from .action_update_ssh_public_key_request import ActionUpdateSshPublicKeyRequest, ActionUpdateSshPublicKeyRequestDict
+from .action_update_user_request import ActionUpdateUserRequest, ActionUpdateUserRequestDict
+from .action_upload_server_certificate_request import (
+    ActionUploadServerCertificateRequest,
+    ActionUploadServerCertificateRequestDict,
+)
+from .action_upload_signing_certificate_request import (
+    ActionUploadSigningCertificateRequest,
+    ActionUploadSigningCertificateRequestDict,
+)
+from .action_upload_ssh_public_key_request import ActionUploadSshPublicKeyRequest, ActionUploadSshPublicKeyRequestDict
+from .add_client_id_to_open_id_connect_provider_request import (
+    AddClientIdToOpenIdConnectProviderRequest,
+    AddClientIdToOpenIdConnectProviderRequestDict,
+)
+from .add_role_to_instance_profile_request import AddRoleToInstanceProfileRequest, AddRoleToInstanceProfileRequestDict
+from .add_user_to_group_request import AddUserToGroupRequest, AddUserToGroupRequestDict
+from .associate_delegation_request_request import (
+    AssociateDelegationRequestRequest,
+    AssociateDelegationRequestRequestDict,
+)
+from .assume_role_request import AssumeRoleRequest, AssumeRoleRequestDict
+from .assume_role_response import AssumeRoleResponse, AssumeRoleResponseDict
+from .assume_role_with_saml_request import AssumeRoleWithSamlRequest, AssumeRoleWithSamlRequestDict
+from .assume_role_with_saml_response import AssumeRoleWithSamlResponse, AssumeRoleWithSamlResponseDict
+from .assume_role_with_web_identity_request import (
+    AssumeRoleWithWebIdentityRequest,
+    AssumeRoleWithWebIdentityRequestDict,
+)
+from .assume_role_with_web_identity_response import (
+    AssumeRoleWithWebIdentityResponse,
+    AssumeRoleWithWebIdentityResponseDict,
+)
+from .assume_root_request import AssumeRootRequest, AssumeRootRequestDict
+from .assume_root_response import AssumeRootResponse, AssumeRootResponseDict
+from .assumed_role_user import AssumedRoleUser, AssumedRoleUserDict
+from .attach_group_policy_request import AttachGroupPolicyRequest, AttachGroupPolicyRequestDict
+from .attach_role_policy_request import AttachRolePolicyRequest, AttachRolePolicyRequestDict
+from .attach_user_policy_request import AttachUserPolicyRequest, AttachUserPolicyRequestDict
+from .attached_permissions_boundary import AttachedPermissionsBoundary, AttachedPermissionsBoundaryDict
+from .attached_policy import AttachedPolicy, AttachedPolicyDict
+from .attribute_mapping import AttributeMapping, AttributeMappingDict
+from .change_password_request import ChangePasswordRequest, ChangePasswordRequestDict
+from .concurrent_modification_exception import ConcurrentModificationException, ConcurrentModificationExceptionDict
+from .concurrent_modification_exception_error import (
+    ConcurrentModificationExceptionError,
+    ConcurrentModificationExceptionErrorDict,
+)
+from .context_entry import ContextEntry, ContextEntryDict
+from .create_access_key_request import CreateAccessKeyRequest, CreateAccessKeyRequestDict
+from .create_access_key_response import CreateAccessKeyResponse, CreateAccessKeyResponseDict
+from .create_account_alias_request import CreateAccountAliasRequest, CreateAccountAliasRequestDict
+from .create_delegation_request_request import CreateDelegationRequestRequest, CreateDelegationRequestRequestDict
+from .create_delegation_request_response import CreateDelegationRequestResponse, CreateDelegationRequestResponseDict
+from .create_group_request import CreateGroupRequest, CreateGroupRequestDict
+from .create_group_response import CreateGroupResponse, CreateGroupResponseDict
+from .create_instance_profile_request import CreateInstanceProfileRequest, CreateInstanceProfileRequestDict
+from .create_instance_profile_response import CreateInstanceProfileResponse, CreateInstanceProfileResponseDict
+from .create_login_profile_request import CreateLoginProfileRequest, CreateLoginProfileRequestDict
+from .create_login_profile_response import CreateLoginProfileResponse, CreateLoginProfileResponseDict
+from .create_open_id_connect_provider_request import (
+    CreateOpenIdConnectProviderRequest,
+    CreateOpenIdConnectProviderRequestDict,
+)
+from .create_open_id_connect_provider_response import (
+    CreateOpenIdConnectProviderResponse,
+    CreateOpenIdConnectProviderResponseDict,
+)
+from .create_policy_request import CreatePolicyRequest, CreatePolicyRequestDict
+from .create_policy_response import CreatePolicyResponse, CreatePolicyResponseDict
+from .create_policy_version_request import CreatePolicyVersionRequest, CreatePolicyVersionRequestDict
+from .create_policy_version_response import CreatePolicyVersionResponse, CreatePolicyVersionResponseDict
+from .create_role_request import CreateRoleRequest, CreateRoleRequestDict
+from .create_role_response import CreateRoleResponse, CreateRoleResponseDict
+from .create_saml_provider_request import CreateSamlProviderRequest, CreateSamlProviderRequestDict
+from .create_saml_provider_response import CreateSamlProviderResponse, CreateSamlProviderResponseDict
+from .create_service_linked_role_request import CreateServiceLinkedRoleRequest, CreateServiceLinkedRoleRequestDict
+from .create_service_linked_role_response import CreateServiceLinkedRoleResponse, CreateServiceLinkedRoleResponseDict
+from .create_service_specific_credential_request import (
+    CreateServiceSpecificCredentialRequest,
+    CreateServiceSpecificCredentialRequestDict,
+)
+from .create_service_specific_credential_response import (
+    CreateServiceSpecificCredentialResponse,
+    CreateServiceSpecificCredentialResponseDict,
+)
+from .create_user_request import CreateUserRequest, CreateUserRequestDict
+from .create_user_response import CreateUserResponse, CreateUserResponseDict
+from .create_virtual_mfa_device_request import CreateVirtualMfaDeviceRequest, CreateVirtualMfaDeviceRequestDict
+from .create_virtual_mfa_device_response import CreateVirtualMfaDeviceResponse, CreateVirtualMfaDeviceResponseDict
+from .credential_report_expired_exception import CredentialReportExpiredException, CredentialReportExpiredExceptionDict
+from .credential_report_expired_exception_error import (
+    CredentialReportExpiredExceptionError,
+    CredentialReportExpiredExceptionErrorDict,
+)
+from .credential_report_not_ready_exception import (
+    CredentialReportNotReadyException,
+    CredentialReportNotReadyExceptionDict,
+)
+from .credential_report_not_ready_exception_error import (
+    CredentialReportNotReadyExceptionError,
+    CredentialReportNotReadyExceptionErrorDict,
+)
+from .credential_summary import CredentialSummary, CredentialSummaryDict
+from .credentials import Credentials, CredentialsDict
+from .crl_detail import CrlDetail, CrlDetailDict
+from .crl_detail_response import CrlDetailResponse, CrlDetailResponseDict
+from .crl_request import CrlRequest, CrlRequestDict
+from .crls_request import CrlsRequest, CrlsRequestDict
+from .deactivate_mfa_device_request import DeactivateMfaDeviceRequest, DeactivateMfaDeviceRequestDict
+from .decode_authorization_message_request import (
+    DecodeAuthorizationMessageRequest,
+    DecodeAuthorizationMessageRequestDict,
+)
+from .decode_authorization_message_response import (
+    DecodeAuthorizationMessageResponse,
+    DecodeAuthorizationMessageResponseDict,
+)
+from .delegation_permission import DelegationPermission, DelegationPermissionDict
+from .delegation_request import DelegationRequest, DelegationRequestDict
+from .delete_access_key_request import DeleteAccessKeyRequest, DeleteAccessKeyRequestDict
+from .delete_account_alias_request import DeleteAccountAliasRequest, DeleteAccountAliasRequestDict
+from .delete_attribute_mapping_response import DeleteAttributeMappingResponse, DeleteAttributeMappingResponseDict
+from .delete_conflict_exception import DeleteConflictException, DeleteConflictExceptionDict
+from .delete_conflict_exception_error import DeleteConflictExceptionError, DeleteConflictExceptionErrorDict
+from .delete_group_policy_request import DeleteGroupPolicyRequest, DeleteGroupPolicyRequestDict
+from .delete_group_request import DeleteGroupRequest, DeleteGroupRequestDict
+from .delete_instance_profile_request import DeleteInstanceProfileRequest, DeleteInstanceProfileRequestDict
+from .delete_login_profile_request import DeleteLoginProfileRequest, DeleteLoginProfileRequestDict
+from .delete_open_id_connect_provider_request import (
+    DeleteOpenIdConnectProviderRequest,
+    DeleteOpenIdConnectProviderRequestDict,
+)
+from .delete_policy_request import DeletePolicyRequest, DeletePolicyRequestDict
+from .delete_policy_version_request import DeletePolicyVersionRequest, DeletePolicyVersionRequestDict
+from .delete_role_permissions_boundary_request import (
+    DeleteRolePermissionsBoundaryRequest,
+    DeleteRolePermissionsBoundaryRequestDict,
+)
+from .delete_role_policy_request import DeleteRolePolicyRequest, DeleteRolePolicyRequestDict
+from .delete_role_request import DeleteRoleRequest, DeleteRoleRequestDict
+from .delete_saml_provider_request import DeleteSamlProviderRequest, DeleteSamlProviderRequestDict
+from .delete_server_certificate_request import DeleteServerCertificateRequest, DeleteServerCertificateRequestDict
+from .delete_service_linked_role_request import DeleteServiceLinkedRoleRequest, DeleteServiceLinkedRoleRequestDict
+from .delete_service_linked_role_response import DeleteServiceLinkedRoleResponse, DeleteServiceLinkedRoleResponseDict
+from .delete_service_specific_credential_request import (
+    DeleteServiceSpecificCredentialRequest,
+    DeleteServiceSpecificCredentialRequestDict,
+)
+from .delete_signing_certificate_request import DeleteSigningCertificateRequest, DeleteSigningCertificateRequestDict
+from .delete_ssh_public_key_request import DeleteSshPublicKeyRequest, DeleteSshPublicKeyRequestDict
+from .delete_user_permissions_boundary_request import (
+    DeleteUserPermissionsBoundaryRequest,
+    DeleteUserPermissionsBoundaryRequestDict,
+)
+from .delete_user_policy_request import DeleteUserPolicyRequest, DeleteUserPolicyRequestDict
+from .delete_user_request import DeleteUserRequest, DeleteUserRequestDict
+from .delete_virtual_mfa_device_request import DeleteVirtualMfaDeviceRequest, DeleteVirtualMfaDeviceRequestDict
+from .deletion_task_failure_reason_type import DeletionTaskFailureReasonType, DeletionTaskFailureReasonTypeDict
+from .detach_group_policy_request import DetachGroupPolicyRequest, DetachGroupPolicyRequestDict
+from .detach_role_policy_request import DetachRolePolicyRequest, DetachRolePolicyRequestDict
+from .detach_user_policy_request import DetachUserPolicyRequest, DetachUserPolicyRequestDict
+from .disable_organizations_root_credentials_management_response import (
+    DisableOrganizationsRootCredentialsManagementResponse,
+    DisableOrganizationsRootCredentialsManagementResponseDict,
+)
+from .disable_organizations_root_sessions_response import (
+    DisableOrganizationsRootSessionsResponse,
+    DisableOrganizationsRootSessionsResponseDict,
+)
+from .duplicate_ssh_public_key_exception import DuplicateSshPublicKeyException, DuplicateSshPublicKeyExceptionDict
+from .duplicate_ssh_public_key_exception_error import (
+    DuplicateSshPublicKeyExceptionError,
+    DuplicateSshPublicKeyExceptionErrorDict,
+)
+from .enable_mfa_device_request import EnableMfaDeviceRequest, EnableMfaDeviceRequestDict
+from .enable_organizations_root_credentials_management_response import (
+    EnableOrganizationsRootCredentialsManagementResponse,
+    EnableOrganizationsRootCredentialsManagementResponseDict,
+)
+from .enable_organizations_root_sessions_response import (
+    EnableOrganizationsRootSessionsResponse,
+    EnableOrganizationsRootSessionsResponseDict,
+)
+from .enable_outbound_web_identity_federation_response import (
+    EnableOutboundWebIdentityFederationResponse,
+    EnableOutboundWebIdentityFederationResponseDict,
+)
+from .entity_already_exists_exception import EntityAlreadyExistsException, EntityAlreadyExistsExceptionDict
+from .entity_already_exists_exception_error import (
+    EntityAlreadyExistsExceptionError,
+    EntityAlreadyExistsExceptionErrorDict,
+)
+from .entity_details import EntityDetails, EntityDetailsDict
+from .entity_info import EntityInfo, EntityInfoDict
+from .entity_temporarily_unmodifiable_exception import (
+    EntityTemporarilyUnmodifiableException,
+    EntityTemporarilyUnmodifiableExceptionDict,
+)
+from .entity_temporarily_unmodifiable_exception_error import (
+    EntityTemporarilyUnmodifiableExceptionError,
+    EntityTemporarilyUnmodifiableExceptionErrorDict,
+)
+from .error_details import ErrorDetails, ErrorDetailsDict
+from .evaluation_result import EvaluationResult, EvaluationResultDict
+from .expired_token_exception import ExpiredTokenException, ExpiredTokenExceptionDict
+from .expired_token_exception_error import ExpiredTokenExceptionError, ExpiredTokenExceptionErrorDict
+from .expired_trade_in_token_exception import ExpiredTradeInTokenException, ExpiredTradeInTokenExceptionDict
+from .expired_trade_in_token_exception_error import (
+    ExpiredTradeInTokenExceptionError,
+    ExpiredTradeInTokenExceptionErrorDict,
+)
+from .feature_disabled_exception import FeatureDisabledException, FeatureDisabledExceptionDict
+from .feature_disabled_exception_error import FeatureDisabledExceptionError, FeatureDisabledExceptionErrorDict
+from .feature_enabled_exception import FeatureEnabledException, FeatureEnabledExceptionDict
+from .feature_enabled_exception_error import FeatureEnabledExceptionError, FeatureEnabledExceptionErrorDict
+from .federated_user import FederatedUser, FederatedUserDict
+from .generate_credential_report_response import GenerateCredentialReportResponse, GenerateCredentialReportResponseDict
+from .generate_organizations_access_report_request import (
+    GenerateOrganizationsAccessReportRequest,
+    GenerateOrganizationsAccessReportRequestDict,
+)
+from .generate_organizations_access_report_response import (
+    GenerateOrganizationsAccessReportResponse,
+    GenerateOrganizationsAccessReportResponseDict,
+)
+from .generate_service_last_accessed_details_request import (
+    GenerateServiceLastAccessedDetailsRequest,
+    GenerateServiceLastAccessedDetailsRequestDict,
+)
+from .generate_service_last_accessed_details_response import (
+    GenerateServiceLastAccessedDetailsResponse,
+    GenerateServiceLastAccessedDetailsResponseDict,
+)
+from .get_access_key_info_request import GetAccessKeyInfoRequest, GetAccessKeyInfoRequestDict
+from .get_access_key_info_response import GetAccessKeyInfoResponse, GetAccessKeyInfoResponseDict
+from .get_access_key_last_used_request import GetAccessKeyLastUsedRequest, GetAccessKeyLastUsedRequestDict
+from .get_access_key_last_used_response import GetAccessKeyLastUsedResponse, GetAccessKeyLastUsedResponseDict
+from .get_account_authorization_details_request import (
+    GetAccountAuthorizationDetailsRequest,
+    GetAccountAuthorizationDetailsRequestDict,
+)
+from .get_account_authorization_details_response import (
+    GetAccountAuthorizationDetailsResponse,
+    GetAccountAuthorizationDetailsResponseDict,
+)
+from .get_account_password_policy_response import GetAccountPasswordPolicyResponse, GetAccountPasswordPolicyResponseDict
+from .get_account_properties_response import GetAccountPropertiesResponse, GetAccountPropertiesResponseDict
+from .get_account_summary_response import GetAccountSummaryResponse, GetAccountSummaryResponseDict
+from .get_caller_identity_response import GetCallerIdentityResponse, GetCallerIdentityResponseDict
+from .get_context_keys_for_custom_policy_request import (
+    GetContextKeysForCustomPolicyRequest,
+    GetContextKeysForCustomPolicyRequestDict,
+)
+from .get_context_keys_for_policy_response import GetContextKeysForPolicyResponse, GetContextKeysForPolicyResponseDict
+from .get_context_keys_for_principal_policy_request import (
+    GetContextKeysForPrincipalPolicyRequest,
+    GetContextKeysForPrincipalPolicyRequestDict,
+)
+from .get_credential_report_response import GetCredentialReportResponse, GetCredentialReportResponseDict
+from .get_delegated_access_token_request import GetDelegatedAccessTokenRequest, GetDelegatedAccessTokenRequestDict
+from .get_delegated_access_token_response import GetDelegatedAccessTokenResponse, GetDelegatedAccessTokenResponseDict
+from .get_delegation_request_request import GetDelegationRequestRequest, GetDelegationRequestRequestDict
+from .get_delegation_request_response import GetDelegationRequestResponse, GetDelegationRequestResponseDict
+from .get_federation_token_request import GetFederationTokenRequest, GetFederationTokenRequestDict
+from .get_federation_token_response import GetFederationTokenResponse, GetFederationTokenResponseDict
+from .get_group_policy_request import GetGroupPolicyRequest, GetGroupPolicyRequestDict
+from .get_group_policy_response import GetGroupPolicyResponse, GetGroupPolicyResponseDict
+from .get_group_request import GetGroupRequest, GetGroupRequestDict
+from .get_group_response import GetGroupResponse, GetGroupResponseDict
+from .get_human_readable_summary_request import GetHumanReadableSummaryRequest, GetHumanReadableSummaryRequestDict
+from .get_human_readable_summary_response import GetHumanReadableSummaryResponse, GetHumanReadableSummaryResponseDict
+from .get_instance_profile_request import GetInstanceProfileRequest, GetInstanceProfileRequestDict
+from .get_instance_profile_response import GetInstanceProfileResponse, GetInstanceProfileResponseDict
+from .get_login_profile_request import GetLoginProfileRequest, GetLoginProfileRequestDict
+from .get_login_profile_response import GetLoginProfileResponse, GetLoginProfileResponseDict
+from .get_mfa_device_request import GetMfaDeviceRequest, GetMfaDeviceRequestDict
+from .get_mfa_device_response import GetMfaDeviceResponse, GetMfaDeviceResponseDict
+from .get_open_id_connect_provider_request import GetOpenIdConnectProviderRequest, GetOpenIdConnectProviderRequestDict
+from .get_open_id_connect_provider_response import (
+    GetOpenIdConnectProviderResponse,
+    GetOpenIdConnectProviderResponseDict,
+)
+from .get_organizations_access_report_request import (
+    GetOrganizationsAccessReportRequest,
+    GetOrganizationsAccessReportRequestDict,
+)
+from .get_organizations_access_report_response import (
+    GetOrganizationsAccessReportResponse,
+    GetOrganizationsAccessReportResponseDict,
+)
+from .get_outbound_web_identity_federation_info_response import (
+    GetOutboundWebIdentityFederationInfoResponse,
+    GetOutboundWebIdentityFederationInfoResponseDict,
+)
+from .get_policy_request import GetPolicyRequest, GetPolicyRequestDict
+from .get_policy_response import GetPolicyResponse, GetPolicyResponseDict
+from .get_policy_version_request import GetPolicyVersionRequest, GetPolicyVersionRequestDict
+from .get_policy_version_response import GetPolicyVersionResponse, GetPolicyVersionResponseDict
+from .get_role_policy_request import GetRolePolicyRequest, GetRolePolicyRequestDict
+from .get_role_policy_response import GetRolePolicyResponse, GetRolePolicyResponseDict
+from .get_role_request import GetRoleRequest, GetRoleRequestDict
+from .get_role_response import GetRoleResponse, GetRoleResponseDict
+from .get_role_template_version_request import GetRoleTemplateVersionRequest, GetRoleTemplateVersionRequestDict
+from .get_role_template_version_response import GetRoleTemplateVersionResponse, GetRoleTemplateVersionResponseDict
+from .get_saml_provider_request import GetSamlProviderRequest, GetSamlProviderRequestDict
+from .get_saml_provider_response import GetSamlProviderResponse, GetSamlProviderResponseDict
+from .get_server_certificate_request import GetServerCertificateRequest, GetServerCertificateRequestDict
+from .get_server_certificate_response import GetServerCertificateResponse, GetServerCertificateResponseDict
+from .get_service_last_accessed_details_request import (
+    GetServiceLastAccessedDetailsRequest,
+    GetServiceLastAccessedDetailsRequestDict,
+)
+from .get_service_last_accessed_details_response import (
+    GetServiceLastAccessedDetailsResponse,
+    GetServiceLastAccessedDetailsResponseDict,
+)
+from .get_service_last_accessed_details_with_entities_request import (
+    GetServiceLastAccessedDetailsWithEntitiesRequest,
+    GetServiceLastAccessedDetailsWithEntitiesRequestDict,
+)
+from .get_service_last_accessed_details_with_entities_response import (
+    GetServiceLastAccessedDetailsWithEntitiesResponse,
+    GetServiceLastAccessedDetailsWithEntitiesResponseDict,
+)
+from .get_service_linked_role_deletion_status_request import (
+    GetServiceLinkedRoleDeletionStatusRequest,
+    GetServiceLinkedRoleDeletionStatusRequestDict,
+)
+from .get_service_linked_role_deletion_status_response import (
+    GetServiceLinkedRoleDeletionStatusResponse,
+    GetServiceLinkedRoleDeletionStatusResponseDict,
+)
+from .get_session_token_request import GetSessionTokenRequest, GetSessionTokenRequestDict
+from .get_session_token_response import GetSessionTokenResponse, GetSessionTokenResponseDict
+from .get_ssh_public_key_request import GetSshPublicKeyRequest, GetSshPublicKeyRequestDict
+from .get_ssh_public_key_response import GetSshPublicKeyResponse, GetSshPublicKeyResponseDict
+from .get_user_policy_request import GetUserPolicyRequest, GetUserPolicyRequestDict
+from .get_user_policy_response import GetUserPolicyResponse, GetUserPolicyResponseDict
+from .get_user_request import GetUserRequest, GetUserRequestDict
+from .get_user_response import GetUserResponse, GetUserResponseDict
+from .get_web_identity_token_request import GetWebIdentityTokenRequest, GetWebIdentityTokenRequestDict
+from .get_web_identity_token_response import GetWebIdentityTokenResponse, GetWebIdentityTokenResponseDict
+from .group import Group, GroupDict
+from .group_detail import GroupDetail, GroupDetailDict
+from .idp_rejected_claim_exception import IdpRejectedClaimException, IdpRejectedClaimExceptionDict
+from .idp_rejected_claim_exception_error import IdpRejectedClaimExceptionError, IdpRejectedClaimExceptionErrorDict
+from .inline_policy import InlinePolicy, InlinePolicyDict
+from .inline_policy_identifier_type import InlinePolicyIdentifierType, InlinePolicyIdentifierTypeDict
+from .instance_profile import InstanceProfile, InstanceProfileDict
+from .instance_property import InstanceProperty, InstancePropertyDict
+from .invalid_authentication_code_exception import (
+    InvalidAuthenticationCodeException,
+    InvalidAuthenticationCodeExceptionDict,
+)
+from .invalid_authentication_code_exception_error import (
+    InvalidAuthenticationCodeExceptionError,
+    InvalidAuthenticationCodeExceptionErrorDict,
+)
+from .invalid_authorization_message_exception import (
+    InvalidAuthorizationMessageException,
+    InvalidAuthorizationMessageExceptionDict,
+)
+from .invalid_authorization_message_exception_error import (
+    InvalidAuthorizationMessageExceptionError,
+    InvalidAuthorizationMessageExceptionErrorDict,
+)
+from .invalid_certificate_exception import InvalidCertificateException, InvalidCertificateExceptionDict
+from .invalid_certificate_exception_error import InvalidCertificateExceptionError, InvalidCertificateExceptionErrorDict
+from .invalid_input_exception import InvalidInputException, InvalidInputExceptionDict
+from .invalid_input_exception_error import InvalidInputExceptionError, InvalidInputExceptionErrorDict
+from .invalid_user_type_exception import InvalidUserTypeException, InvalidUserTypeExceptionDict
+from .invalid_user_type_exception_error import InvalidUserTypeExceptionError, InvalidUserTypeExceptionErrorDict
+from .jwt_payload_size_exceeded_exception import JwtPayloadSizeExceededException, JwtPayloadSizeExceededExceptionDict
+from .jwt_payload_size_exceeded_exception_error import (
+    JwtPayloadSizeExceededExceptionError,
+    JwtPayloadSizeExceededExceptionErrorDict,
+)
+from .limit_exceeded_exception import LimitExceededException, LimitExceededExceptionDict
+from .limit_exceeded_exception_error import LimitExceededExceptionError, LimitExceededExceptionErrorDict
+from .list_access_keys_request import ListAccessKeysRequest, ListAccessKeysRequestDict
+from .list_access_keys_response import ListAccessKeysResponse, ListAccessKeysResponseDict
+from .list_account_aliases_request import ListAccountAliasesRequest, ListAccountAliasesRequestDict
+from .list_account_aliases_response import ListAccountAliasesResponse, ListAccountAliasesResponseDict
+from .list_attached_group_policies_request import ListAttachedGroupPoliciesRequest, ListAttachedGroupPoliciesRequestDict
+from .list_attached_group_policies_response import (
+    ListAttachedGroupPoliciesResponse,
+    ListAttachedGroupPoliciesResponseDict,
+)
+from .list_attached_role_policies_request import ListAttachedRolePoliciesRequest, ListAttachedRolePoliciesRequestDict
+from .list_attached_role_policies_response import ListAttachedRolePoliciesResponse, ListAttachedRolePoliciesResponseDict
+from .list_attached_user_policies_request import ListAttachedUserPoliciesRequest, ListAttachedUserPoliciesRequestDict
+from .list_attached_user_policies_response import ListAttachedUserPoliciesResponse, ListAttachedUserPoliciesResponseDict
+from .list_crls_response import ListCrlsResponse, ListCrlsResponseDict
+from .list_delegation_requests_request import ListDelegationRequestsRequest, ListDelegationRequestsRequestDict
+from .list_delegation_requests_response import ListDelegationRequestsResponse, ListDelegationRequestsResponseDict
+from .list_entities_for_policy_request import ListEntitiesForPolicyRequest, ListEntitiesForPolicyRequestDict
+from .list_entities_for_policy_response import ListEntitiesForPolicyResponse, ListEntitiesForPolicyResponseDict
+from .list_group_policies_request import ListGroupPoliciesRequest, ListGroupPoliciesRequestDict
+from .list_group_policies_response import ListGroupPoliciesResponse, ListGroupPoliciesResponseDict
+from .list_groups_for_user_request import ListGroupsForUserRequest, ListGroupsForUserRequestDict
+from .list_groups_for_user_response import ListGroupsForUserResponse, ListGroupsForUserResponseDict
+from .list_groups_request import ListGroupsRequest, ListGroupsRequestDict
+from .list_groups_response import ListGroupsResponse, ListGroupsResponseDict
+from .list_instance_profile_tags_request import ListInstanceProfileTagsRequest, ListInstanceProfileTagsRequestDict
+from .list_instance_profile_tags_response import ListInstanceProfileTagsResponse, ListInstanceProfileTagsResponseDict
+from .list_instance_profiles_for_role_request import (
+    ListInstanceProfilesForRoleRequest,
+    ListInstanceProfilesForRoleRequestDict,
+)
+from .list_instance_profiles_for_role_response import (
+    ListInstanceProfilesForRoleResponse,
+    ListInstanceProfilesForRoleResponseDict,
+)
+from .list_instance_profiles_request import ListInstanceProfilesRequest, ListInstanceProfilesRequestDict
+from .list_instance_profiles_response import ListInstanceProfilesResponse, ListInstanceProfilesResponseDict
+from .list_mfa_device_tags_request import ListMfaDeviceTagsRequest, ListMfaDeviceTagsRequestDict
+from .list_mfa_device_tags_response import ListMfaDeviceTagsResponse, ListMfaDeviceTagsResponseDict
+from .list_mfa_devices_request import ListMfaDevicesRequest, ListMfaDevicesRequestDict
+from .list_mfa_devices_response import ListMfaDevicesResponse, ListMfaDevicesResponseDict
+from .list_open_id_connect_provider_tags_request import (
+    ListOpenIdConnectProviderTagsRequest,
+    ListOpenIdConnectProviderTagsRequestDict,
+)
+from .list_open_id_connect_provider_tags_response import (
+    ListOpenIdConnectProviderTagsResponse,
+    ListOpenIdConnectProviderTagsResponseDict,
+)
+from .list_open_id_connect_providers_response import (
+    ListOpenIdConnectProvidersResponse,
+    ListOpenIdConnectProvidersResponseDict,
+)
+from .list_organizations_features_response import (
+    ListOrganizationsFeaturesResponse,
+    ListOrganizationsFeaturesResponseDict,
+)
+from .list_policies_granting_service_access_entry import (
+    ListPoliciesGrantingServiceAccessEntry,
+    ListPoliciesGrantingServiceAccessEntryDict,
+)
+from .list_policies_granting_service_access_request import (
+    ListPoliciesGrantingServiceAccessRequest,
+    ListPoliciesGrantingServiceAccessRequestDict,
+)
+from .list_policies_granting_service_access_response import (
+    ListPoliciesGrantingServiceAccessResponse,
+    ListPoliciesGrantingServiceAccessResponseDict,
+)
+from .list_policies_request import ListPoliciesRequest, ListPoliciesRequestDict
+from .list_policies_response import ListPoliciesResponse, ListPoliciesResponseDict
+from .list_policy_tags_request import ListPolicyTagsRequest, ListPolicyTagsRequestDict
+from .list_policy_tags_response import ListPolicyTagsResponse, ListPolicyTagsResponseDict
+from .list_policy_versions_request import ListPolicyVersionsRequest, ListPolicyVersionsRequestDict
+from .list_policy_versions_response import ListPolicyVersionsResponse, ListPolicyVersionsResponseDict
+from .list_profiles_response import ListProfilesResponse, ListProfilesResponseDict
+from .list_role_policies_request import ListRolePoliciesRequest, ListRolePoliciesRequestDict
+from .list_role_policies_response import ListRolePoliciesResponse, ListRolePoliciesResponseDict
+from .list_role_tags_request import ListRoleTagsRequest, ListRoleTagsRequestDict
+from .list_role_tags_response import ListRoleTagsResponse, ListRoleTagsResponseDict
+from .list_roles_request import ListRolesRequest, ListRolesRequestDict
+from .list_roles_response import ListRolesResponse, ListRolesResponseDict
+from .list_saml_provider_tags_request import ListSamlProviderTagsRequest, ListSamlProviderTagsRequestDict
+from .list_saml_provider_tags_response import ListSamlProviderTagsResponse, ListSamlProviderTagsResponseDict
+from .list_saml_providers_response import ListSamlProvidersResponse, ListSamlProvidersResponseDict
+from .list_server_certificate_tags_request import ListServerCertificateTagsRequest, ListServerCertificateTagsRequestDict
+from .list_server_certificate_tags_response import (
+    ListServerCertificateTagsResponse,
+    ListServerCertificateTagsResponseDict,
+)
+from .list_server_certificates_request import ListServerCertificatesRequest, ListServerCertificatesRequestDict
+from .list_server_certificates_response import ListServerCertificatesResponse, ListServerCertificatesResponseDict
+from .list_service_specific_credentials_request import (
+    ListServiceSpecificCredentialsRequest,
+    ListServiceSpecificCredentialsRequestDict,
+)
+from .list_service_specific_credentials_response import (
+    ListServiceSpecificCredentialsResponse,
+    ListServiceSpecificCredentialsResponseDict,
+)
+from .list_signing_certificates_request import ListSigningCertificatesRequest, ListSigningCertificatesRequestDict
+from .list_signing_certificates_response import ListSigningCertificatesResponse, ListSigningCertificatesResponseDict
+from .list_ssh_public_keys_request import ListSshPublicKeysRequest, ListSshPublicKeysRequestDict
+from .list_ssh_public_keys_response import ListSshPublicKeysResponse, ListSshPublicKeysResponseDict
+from .list_subjects_response import ListSubjectsResponse, ListSubjectsResponseDict
+from .list_tags_for_resource_response import ListTagsForResourceResponse, ListTagsForResourceResponseDict
+from .list_trust_anchors_response import ListTrustAnchorsResponse, ListTrustAnchorsResponseDict
+from .list_user_policies_request import ListUserPoliciesRequest, ListUserPoliciesRequestDict
+from .list_user_policies_response import ListUserPoliciesResponse, ListUserPoliciesResponseDict
+from .list_user_tags_request import ListUserTagsRequest, ListUserTagsRequestDict
+from .list_user_tags_response import ListUserTagsResponse, ListUserTagsResponseDict
+from .list_users_request import ListUsersRequest, ListUsersRequestDict
+from .list_users_response import ListUsersResponse, ListUsersResponseDict
+from .list_virtual_mfa_devices_request import ListVirtualMfaDevicesRequest, ListVirtualMfaDevicesRequestDict
+from .list_virtual_mfa_devices_response import ListVirtualMfaDevicesResponse, ListVirtualMfaDevicesResponseDict
+from .login_profile import LoginProfile, LoginProfileDict
+from .malformed_policy_document_exception import MalformedPolicyDocumentException, MalformedPolicyDocumentExceptionDict
+from .malformed_policy_document_exception_error import (
+    MalformedPolicyDocumentExceptionError,
+    MalformedPolicyDocumentExceptionErrorDict,
+)
+from .managed_policy_detail import ManagedPolicyDetail, ManagedPolicyDetailDict
+from .mapping_rule import MappingRule, MappingRuleDict
+from .mfa_device import MfaDevice, MfaDeviceDict
+from .no_such_entity_exception import NoSuchEntityException, NoSuchEntityExceptionDict
+from .no_such_entity_exception_error import NoSuchEntityExceptionError, NoSuchEntityExceptionErrorDict
+from .notification_setting import NotificationSetting, NotificationSettingDict
+from .notification_setting_detail import NotificationSettingDetail, NotificationSettingDetailDict
+from .notification_setting_key import NotificationSettingKey, NotificationSettingKeyDict
+from .open_id_connect_provider_list_entry import OpenIdConnectProviderListEntry, OpenIdConnectProviderListEntryDict
+from .ordered_organization_policy_type import OrderedOrganizationPolicyType, OrderedOrganizationPolicyTypeDict
+from .organizations_decision_detail import OrganizationsDecisionDetail, OrganizationsDecisionDetailDict
+from .outbound_web_identity_federation_disabled_exception import (
+    OutboundWebIdentityFederationDisabledException,
+    OutboundWebIdentityFederationDisabledExceptionDict,
+)
+from .outbound_web_identity_federation_disabled_exception_error import (
+    OutboundWebIdentityFederationDisabledExceptionError,
+    OutboundWebIdentityFederationDisabledExceptionErrorDict,
+)
+from .parameter_definition import ParameterDefinition, ParameterDefinitionDict
+from .password_policy import PasswordPolicy, PasswordPolicyDict
+from .password_policy_violation_exception import PasswordPolicyViolationException, PasswordPolicyViolationExceptionDict
+from .password_policy_violation_exception_error import (
+    PasswordPolicyViolationExceptionError,
+    PasswordPolicyViolationExceptionErrorDict,
+)
+from .permissions_boundary_decision_detail import (
+    PermissionsBoundaryDecisionDetail,
+    PermissionsBoundaryDecisionDetailDict,
+)
+from .policy import Policy, PolicyDict
+from .policy_descriptor_type import PolicyDescriptorType, PolicyDescriptorTypeDict
+from .policy_detail import PolicyDetail, PolicyDetailDict
+from .policy_evaluation_exception import PolicyEvaluationException, PolicyEvaluationExceptionDict
+from .policy_evaluation_exception_error import PolicyEvaluationExceptionError, PolicyEvaluationExceptionErrorDict
+from .policy_granting_service_access import PolicyGrantingServiceAccess, PolicyGrantingServiceAccessDict
+from .policy_group import PolicyGroup, PolicyGroupDict
+from .policy_identifier import PolicyIdentifier, PolicyIdentifierDict
+from .policy_parameter import PolicyParameter, PolicyParameterDict
+from .policy_role import PolicyRole, PolicyRoleDict
+from .policy_user import PolicyUser, PolicyUserDict
+from .policy_version import PolicyVersion, PolicyVersionDict
+from .position import Position, PositionDict
+from .profile_detail import ProfileDetail, ProfileDetailDict
+from .profile_detail_response import ProfileDetailResponse, ProfileDetailResponseDict
+from .profile_request import ProfileRequest, ProfileRequestDict
+from .profiles_mappings_request import ProfilesMappingsRequest, ProfilesMappingsRequestDict
+from .profiles_request import ProfilesRequest, ProfilesRequestDict
+from .provided_context import ProvidedContext, ProvidedContextDict
+from .put_account_properties_request import PutAccountPropertiesRequest, PutAccountPropertiesRequestDict
+from .put_attribute_mapping_response import PutAttributeMappingResponse, PutAttributeMappingResponseDict
+from .put_group_policy_request import PutGroupPolicyRequest, PutGroupPolicyRequestDict
+from .put_notification_settings_response import PutNotificationSettingsResponse, PutNotificationSettingsResponseDict
+from .put_notifications_settings_request import PutNotificationsSettingsRequest, PutNotificationsSettingsRequestDict
+from .put_role_permissions_boundary_request import (
+    PutRolePermissionsBoundaryRequest,
+    PutRolePermissionsBoundaryRequestDict,
+)
+from .put_role_policy_request import PutRolePolicyRequest, PutRolePolicyRequestDict
+from .put_user_permissions_boundary_request import (
+    PutUserPermissionsBoundaryRequest,
+    PutUserPermissionsBoundaryRequestDict,
+)
+from .put_user_policy_request import PutUserPolicyRequest, PutUserPolicyRequestDict
+from .region_disabled_exception import RegionDisabledException, RegionDisabledExceptionDict
+from .region_disabled_exception_error import RegionDisabledExceptionError, RegionDisabledExceptionErrorDict
+from .reject_delegation_request_request import RejectDelegationRequestRequest, RejectDelegationRequestRequestDict
+from .remove_client_id_from_open_id_connect_provider_request import (
+    RemoveClientIdFromOpenIdConnectProviderRequest,
+    RemoveClientIdFromOpenIdConnectProviderRequestDict,
+)
+from .remove_role_from_instance_profile_request import (
+    RemoveRoleFromInstanceProfileRequest,
+    RemoveRoleFromInstanceProfileRequestDict,
+)
+from .remove_user_from_group_request import RemoveUserFromGroupRequest, RemoveUserFromGroupRequestDict
+from .replacement_value_entry import ReplacementValueEntry, ReplacementValueEntryDict
+from .report_generation_limit_exceeded_exception import (
+    ReportGenerationLimitExceededException,
+    ReportGenerationLimitExceededExceptionDict,
+)
+from .report_generation_limit_exceeded_exception_error import (
+    ReportGenerationLimitExceededExceptionError,
+    ReportGenerationLimitExceededExceptionErrorDict,
+)
+from .reset_notification_settings_response import (
+    ResetNotificationSettingsResponse,
+    ResetNotificationSettingsResponseDict,
+)
+from .reset_notifications_settings_request import (
+    ResetNotificationsSettingsRequest,
+    ResetNotificationsSettingsRequestDict,
+)
+from .reset_service_specific_credential_request import (
+    ResetServiceSpecificCredentialRequest,
+    ResetServiceSpecificCredentialRequestDict,
+)
+from .reset_service_specific_credential_response import (
+    ResetServiceSpecificCredentialResponse,
+    ResetServiceSpecificCredentialResponseDict,
+)
+from .resource_not_found_exception import ResourceNotFoundException, ResourceNotFoundExceptionDict
+from .resource_not_found_exception_error import ResourceNotFoundExceptionError, ResourceNotFoundExceptionErrorDict
+from .resource_specific_result import ResourceSpecificResult, ResourceSpecificResultDict
+from .resync_mfa_device_request import ResyncMfaDeviceRequest, ResyncMfaDeviceRequestDict
+from .role import Role, RoleDict
+from .role_detail import RoleDetail, RoleDetailDict
+from .role_last_used import RoleLastUsed, RoleLastUsedDict
+from .role_template_version import RoleTemplateVersion, RoleTemplateVersionDict
+from .role_usage_type import RoleUsageType, RoleUsageTypeDict
+from .rolesanywhere_tag import RolesanywhereTag, RolesanywhereTagDict
+from .saml_private_key import SamlPrivateKey, SamlPrivateKeyDict
+from .saml_provider_list_entry import SamlProviderListEntry, SamlProviderListEntryDict
+from .send_delegation_token_request import SendDelegationTokenRequest, SendDelegationTokenRequestDict
+from .server_certificate import ServerCertificate, ServerCertificateDict
+from .server_certificate_metadata import ServerCertificateMetadata, ServerCertificateMetadataDict
+from .service_failure_exception import ServiceFailureException, ServiceFailureExceptionDict
+from .service_failure_exception_error import ServiceFailureExceptionError, ServiceFailureExceptionErrorDict
+from .service_last_accessed import ServiceLastAccessed, ServiceLastAccessedDict
+from .service_specific_credential import ServiceSpecificCredential, ServiceSpecificCredentialDict
+from .service_specific_credential_metadata import (
+    ServiceSpecificCredentialMetadata,
+    ServiceSpecificCredentialMetadataDict,
+)
+from .service_unavailable_exception import ServiceUnavailableException, ServiceUnavailableExceptionDict
+from .service_unavailable_exception_error import ServiceUnavailableExceptionError, ServiceUnavailableExceptionErrorDict
+from .set_default_policy_version_request import SetDefaultPolicyVersionRequest, SetDefaultPolicyVersionRequestDict
+from .set_security_token_service_preferences_request import (
+    SetSecurityTokenServicePreferencesRequest,
+    SetSecurityTokenServicePreferencesRequestDict,
+)
+from .signing_certificate import SigningCertificate, SigningCertificateDict
+from .simulate_custom_policy_request import SimulateCustomPolicyRequest, SimulateCustomPolicyRequestDict
+from .simulate_policy_response import SimulatePolicyResponse, SimulatePolicyResponseDict
+from .simulate_principal_policy_request import SimulatePrincipalPolicyRequest, SimulatePrincipalPolicyRequestDict
+from .source import Source, SourceDict
+from .source_data import SourceData, SourceDataDict
+from .source_role_template import SourceRoleTemplate, SourceRoleTemplateDict
+from .ssh_public_key import SshPublicKey, SshPublicKeyDict
+from .ssh_public_key_metadata import SshPublicKeyMetadata, SshPublicKeyMetadataDict
+from .statement import Statement, StatementDict
+from .sts_tag import StsTag, StsTagDict
+from .subject_detail import SubjectDetail, SubjectDetailDict
+from .subject_detail_response import SubjectDetailResponse, SubjectDetailResponseDict
+from .subject_summary import SubjectSummary, SubjectSummaryDict
+from .tag_instance_profile_request import TagInstanceProfileRequest, TagInstanceProfileRequestDict
+from .tag_mfa_device_request import TagMfaDeviceRequest, TagMfaDeviceRequestDict
+from .tag_model import TagModel, TagModelDict
+from .tag_open_id_connect_provider_request import TagOpenIdConnectProviderRequest, TagOpenIdConnectProviderRequestDict
+from .tag_policy_request import TagPolicyRequest, TagPolicyRequestDict
+from .tag_resource_request import TagResourceRequest, TagResourceRequestDict
+from .tag_role_request import TagRoleRequest, TagRoleRequestDict
+from .tag_saml_provider_request import TagSamlProviderRequest, TagSamlProviderRequestDict
+from .tag_server_certificate_request import TagServerCertificateRequest, TagServerCertificateRequestDict
+from .tag_template import TagTemplate, TagTemplateDict
+from .tag_user_request import TagUserRequest, TagUserRequestDict
+from .too_many_tags_exception import TooManyTagsException, TooManyTagsExceptionDict
+from .too_many_tags_exception_error import TooManyTagsExceptionError, TooManyTagsExceptionErrorDict
+from .tracked_action_last_accessed import TrackedActionLastAccessed, TrackedActionLastAccessedDict
+from .trust_anchor_detail import TrustAnchorDetail, TrustAnchorDetailDict
+from .trust_anchor_detail_response import TrustAnchorDetailResponse, TrustAnchorDetailResponseDict
+from .trustanchor_request import TrustanchorRequest, TrustanchorRequestDict
+from .trustanchors_request import TrustanchorsRequest, TrustanchorsRequestDict
+from .unmodifiable_entity_exception import UnmodifiableEntityException, UnmodifiableEntityExceptionDict
+from .unmodifiable_entity_exception_error import UnmodifiableEntityExceptionError, UnmodifiableEntityExceptionErrorDict
+from .unrecognized_public_key_encoding_exception import (
+    UnrecognizedPublicKeyEncodingException,
+    UnrecognizedPublicKeyEncodingExceptionDict,
+)
+from .unrecognized_public_key_encoding_exception_error import (
+    UnrecognizedPublicKeyEncodingExceptionError,
+    UnrecognizedPublicKeyEncodingExceptionErrorDict,
+)
+from .untag_instance_profile_request import UntagInstanceProfileRequest, UntagInstanceProfileRequestDict
+from .untag_mfa_device_request import UntagMfaDeviceRequest, UntagMfaDeviceRequestDict
+from .untag_open_id_connect_provider_request import (
+    UntagOpenIdConnectProviderRequest,
+    UntagOpenIdConnectProviderRequestDict,
+)
+from .untag_policy_request import UntagPolicyRequest, UntagPolicyRequestDict
+from .untag_resource_request import UntagResourceRequest, UntagResourceRequestDict
+from .untag_role_request import UntagRoleRequest, UntagRoleRequestDict
+from .untag_saml_provider_request import UntagSamlProviderRequest, UntagSamlProviderRequestDict
+from .untag_server_certificate_request import UntagServerCertificateRequest, UntagServerCertificateRequestDict
+from .untag_user_request import UntagUserRequest, UntagUserRequestDict
+from .update_access_key_request import UpdateAccessKeyRequest, UpdateAccessKeyRequestDict
+from .update_account_password_policy_request import (
+    UpdateAccountPasswordPolicyRequest,
+    UpdateAccountPasswordPolicyRequestDict,
+)
+from .update_assume_role_policy_request import UpdateAssumeRolePolicyRequest, UpdateAssumeRolePolicyRequestDict
+from .update_delegation_request_request import UpdateDelegationRequestRequest, UpdateDelegationRequestRequestDict
+from .update_group_request import UpdateGroupRequest, UpdateGroupRequestDict
+from .update_login_profile_request import UpdateLoginProfileRequest, UpdateLoginProfileRequestDict
+from .update_open_id_connect_provider_thumbprint_request import (
+    UpdateOpenIdConnectProviderThumbprintRequest,
+    UpdateOpenIdConnectProviderThumbprintRequestDict,
+)
+from .update_role_description_request import UpdateRoleDescriptionRequest, UpdateRoleDescriptionRequestDict
+from .update_role_description_response import UpdateRoleDescriptionResponse, UpdateRoleDescriptionResponseDict
+from .update_role_request import UpdateRoleRequest, UpdateRoleRequestDict
+from .update_saml_provider_request import UpdateSamlProviderRequest, UpdateSamlProviderRequestDict
+from .update_saml_provider_response import UpdateSamlProviderResponse, UpdateSamlProviderResponseDict
+from .update_server_certificate_request import UpdateServerCertificateRequest, UpdateServerCertificateRequestDict
+from .update_service_specific_credential_request import (
+    UpdateServiceSpecificCredentialRequest,
+    UpdateServiceSpecificCredentialRequestDict,
+)
+from .update_signing_certificate_request import UpdateSigningCertificateRequest, UpdateSigningCertificateRequestDict
+from .update_ssh_public_key_request import UpdateSshPublicKeyRequest, UpdateSshPublicKeyRequestDict
+from .update_user_request import UpdateUserRequest, UpdateUserRequestDict
+from .upload_server_certificate_request import UploadServerCertificateRequest, UploadServerCertificateRequestDict
+from .upload_server_certificate_response import UploadServerCertificateResponse, UploadServerCertificateResponseDict
+from .upload_signing_certificate_request import UploadSigningCertificateRequest, UploadSigningCertificateRequestDict
+from .upload_signing_certificate_response import UploadSigningCertificateResponse, UploadSigningCertificateResponseDict
+from .upload_ssh_public_key_request import UploadSshPublicKeyRequest, UploadSshPublicKeyRequestDict
+from .upload_ssh_public_key_response import UploadSshPublicKeyResponse, UploadSshPublicKeyResponseDict
+from .user import User, UserDict
+from .user_detail import UserDetail, UserDetailDict
+from .validation_exception import ValidationException, ValidationExceptionDict
+from .validation_exception_error import ValidationExceptionError, ValidationExceptionErrorDict
+from .virtual_mfa_device import VirtualMfaDevice, VirtualMfaDeviceDict
+
+__all__ = [
+    "enums",
+    "AcceptDelegationRequestRequest",
+    "AcceptDelegationRequestRequestDict",
+    "AccessDeniedException",
+    "AccessDeniedExceptionDict",
+    "AccessDeniedExceptionError",
+    "AccessDeniedExceptionErrorDict",
+    "AccessDetail",
+    "AccessDetailDict",
+    "AccessKey",
+    "AccessKeyDict",
+    "AccessKeyLastUsed",
+    "AccessKeyLastUsedDict",
+    "AccessKeyMetadata",
+    "AccessKeyMetadataDict",
+    "AccountNotManagementOrDelegatedAdministratorException",
+    "AccountNotManagementOrDelegatedAdministratorExceptionDict",
+    "AccountNotManagementOrDelegatedAdministratorExceptionError",
+    "AccountNotManagementOrDelegatedAdministratorExceptionErrorDict",
+    "AcquireRoleRequest",
+    "AcquireRoleRequestDict",
+    "AcquireRoleResponse",
+    "AcquireRoleResponseDict",
+    "ActionAcceptDelegationRequestRequest",
+    "ActionAcceptDelegationRequestRequestDict",
+    "ActionAcquireRoleRequest",
+    "ActionAcquireRoleRequestDict",
+    "ActionAddClientIdToOpenIdConnectProviderRequest",
+    "ActionAddClientIdToOpenIdConnectProviderRequestDict",
+    "ActionAddRoleToInstanceProfileRequest",
+    "ActionAddRoleToInstanceProfileRequestDict",
+    "ActionAddUserToGroupRequest",
+    "ActionAddUserToGroupRequestDict",
+    "ActionAssociateDelegationRequestRequest",
+    "ActionAssociateDelegationRequestRequestDict",
+    "ActionAssumeRoleRequest",
+    "ActionAssumeRoleRequestDict",
+    "ActionAssumeRoleWithSamlRequest",
+    "ActionAssumeRoleWithSamlRequestDict",
+    "ActionAssumeRoleWithWebIdentityRequest",
+    "ActionAssumeRoleWithWebIdentityRequestDict",
+    "ActionAssumeRootRequest",
+    "ActionAssumeRootRequestDict",
+    "ActionAttachGroupPolicyRequest",
+    "ActionAttachGroupPolicyRequestDict",
+    "ActionAttachRolePolicyRequest",
+    "ActionAttachRolePolicyRequestDict",
+    "ActionAttachUserPolicyRequest",
+    "ActionAttachUserPolicyRequestDict",
+    "ActionChangePasswordRequest",
+    "ActionChangePasswordRequestDict",
+    "ActionCreateAccessKeyRequest",
+    "ActionCreateAccessKeyRequestDict",
+    "ActionCreateAccountAliasRequest",
+    "ActionCreateAccountAliasRequestDict",
+    "ActionCreateDelegationRequestRequest",
+    "ActionCreateDelegationRequestRequestDict",
+    "ActionCreateGroupRequest",
+    "ActionCreateGroupRequestDict",
+    "ActionCreateInstanceProfileRequest",
+    "ActionCreateInstanceProfileRequestDict",
+    "ActionCreateLoginProfileRequest",
+    "ActionCreateLoginProfileRequestDict",
+    "ActionCreateOpenIdConnectProviderRequest",
+    "ActionCreateOpenIdConnectProviderRequestDict",
+    "ActionCreatePolicyRequest",
+    "ActionCreatePolicyRequestDict",
+    "ActionCreatePolicyVersionRequest",
+    "ActionCreatePolicyVersionRequestDict",
+    "ActionCreateRoleRequest",
+    "ActionCreateRoleRequestDict",
+    "ActionCreateSamlProviderRequest",
+    "ActionCreateSamlProviderRequestDict",
+    "ActionCreateServiceLinkedRoleRequest",
+    "ActionCreateServiceLinkedRoleRequestDict",
+    "ActionCreateServiceSpecificCredentialRequest",
+    "ActionCreateServiceSpecificCredentialRequestDict",
+    "ActionCreateUserRequest",
+    "ActionCreateUserRequestDict",
+    "ActionCreateVirtualMfaDeviceRequest",
+    "ActionCreateVirtualMfaDeviceRequestDict",
+    "ActionDeactivateMfaDeviceRequest",
+    "ActionDeactivateMfaDeviceRequestDict",
+    "ActionDecodeAuthorizationMessageRequest",
+    "ActionDecodeAuthorizationMessageRequestDict",
+    "ActionDeleteAccessKeyRequest",
+    "ActionDeleteAccessKeyRequestDict",
+    "ActionDeleteAccountAliasRequest",
+    "ActionDeleteAccountAliasRequestDict",
+    "ActionDeleteAccountPasswordPolicyRequest",
+    "ActionDeleteAccountPasswordPolicyRequestDict",
+    "ActionDeleteGroupPolicyRequest",
+    "ActionDeleteGroupPolicyRequestDict",
+    "ActionDeleteGroupRequest",
+    "ActionDeleteGroupRequestDict",
+    "ActionDeleteInstanceProfileRequest",
+    "ActionDeleteInstanceProfileRequestDict",
+    "ActionDeleteLoginProfileRequest",
+    "ActionDeleteLoginProfileRequestDict",
+    "ActionDeleteOpenIdConnectProviderRequest",
+    "ActionDeleteOpenIdConnectProviderRequestDict",
+    "ActionDeletePolicyRequest",
+    "ActionDeletePolicyRequestDict",
+    "ActionDeletePolicyVersionRequest",
+    "ActionDeletePolicyVersionRequestDict",
+    "ActionDeleteRolePermissionsBoundaryRequest",
+    "ActionDeleteRolePermissionsBoundaryRequestDict",
+    "ActionDeleteRolePolicyRequest",
+    "ActionDeleteRolePolicyRequestDict",
+    "ActionDeleteRoleRequest",
+    "ActionDeleteRoleRequestDict",
+    "ActionDeleteSamlProviderRequest",
+    "ActionDeleteSamlProviderRequestDict",
+    "ActionDeleteServerCertificateRequest",
+    "ActionDeleteServerCertificateRequestDict",
+    "ActionDeleteServiceLinkedRoleRequest",
+    "ActionDeleteServiceLinkedRoleRequestDict",
+    "ActionDeleteServiceSpecificCredentialRequest",
+    "ActionDeleteServiceSpecificCredentialRequestDict",
+    "ActionDeleteSigningCertificateRequest",
+    "ActionDeleteSigningCertificateRequestDict",
+    "ActionDeleteSshPublicKeyRequest",
+    "ActionDeleteSshPublicKeyRequestDict",
+    "ActionDeleteUserPermissionsBoundaryRequest",
+    "ActionDeleteUserPermissionsBoundaryRequestDict",
+    "ActionDeleteUserPolicyRequest",
+    "ActionDeleteUserPolicyRequestDict",
+    "ActionDeleteUserRequest",
+    "ActionDeleteUserRequestDict",
+    "ActionDeleteVirtualMfaDeviceRequest",
+    "ActionDeleteVirtualMfaDeviceRequestDict",
+    "ActionDetachGroupPolicyRequest",
+    "ActionDetachGroupPolicyRequestDict",
+    "ActionDetachRolePolicyRequest",
+    "ActionDetachRolePolicyRequestDict",
+    "ActionDetachUserPolicyRequest",
+    "ActionDetachUserPolicyRequestDict",
+    "ActionDisableOrganizationsRootCredentialsManagementRequest",
+    "ActionDisableOrganizationsRootCredentialsManagementRequestDict",
+    "ActionDisableOrganizationsRootSessionsRequest",
+    "ActionDisableOrganizationsRootSessionsRequestDict",
+    "ActionDisableOutboundWebIdentityFederationRequest",
+    "ActionDisableOutboundWebIdentityFederationRequestDict",
+    "ActionEnableMfaDeviceRequest",
+    "ActionEnableMfaDeviceRequestDict",
+    "ActionEnableOrganizationsRootCredentialsManagementRequest",
+    "ActionEnableOrganizationsRootCredentialsManagementRequestDict",
+    "ActionEnableOrganizationsRootSessionsRequest",
+    "ActionEnableOrganizationsRootSessionsRequestDict",
+    "ActionEnableOutboundWebIdentityFederationRequest",
+    "ActionEnableOutboundWebIdentityFederationRequestDict",
+    "ActionGenerateCredentialReportRequest",
+    "ActionGenerateCredentialReportRequestDict",
+    "ActionGenerateOrganizationsAccessReportRequest",
+    "ActionGenerateOrganizationsAccessReportRequestDict",
+    "ActionGenerateServiceLastAccessedDetailsRequest",
+    "ActionGenerateServiceLastAccessedDetailsRequestDict",
+    "ActionGetAccessKeyInfoRequest",
+    "ActionGetAccessKeyInfoRequestDict",
+    "ActionGetAccessKeyLastUsedRequest",
+    "ActionGetAccessKeyLastUsedRequestDict",
+    "ActionGetAccountAuthorizationDetailsRequest",
+    "ActionGetAccountAuthorizationDetailsRequestDict",
+    "ActionGetAccountPasswordPolicyRequest",
+    "ActionGetAccountPasswordPolicyRequestDict",
+    "ActionGetAccountPropertiesRequest",
+    "ActionGetAccountPropertiesRequestDict",
+    "ActionGetAccountSummaryRequest",
+    "ActionGetAccountSummaryRequestDict",
+    "ActionGetCallerIdentityRequest",
+    "ActionGetCallerIdentityRequestDict",
+    "ActionGetContextKeysForCustomPolicyRequest",
+    "ActionGetContextKeysForCustomPolicyRequestDict",
+    "ActionGetContextKeysForPrincipalPolicyRequest",
+    "ActionGetContextKeysForPrincipalPolicyRequestDict",
+    "ActionGetCredentialReportRequest",
+    "ActionGetCredentialReportRequestDict",
+    "ActionGetDelegatedAccessTokenRequest",
+    "ActionGetDelegatedAccessTokenRequestDict",
+    "ActionGetDelegationRequestRequest",
+    "ActionGetDelegationRequestRequestDict",
+    "ActionGetFederationTokenRequest",
+    "ActionGetFederationTokenRequestDict",
+    "ActionGetGroupPolicyRequest",
+    "ActionGetGroupPolicyRequestDict",
+    "ActionGetGroupRequest",
+    "ActionGetGroupRequestDict",
+    "ActionGetHumanReadableSummaryRequest",
+    "ActionGetHumanReadableSummaryRequestDict",
+    "ActionGetInstanceProfileRequest",
+    "ActionGetInstanceProfileRequestDict",
+    "ActionGetLoginProfileRequest",
+    "ActionGetLoginProfileRequestDict",
+    "ActionGetMfaDeviceRequest",
+    "ActionGetMfaDeviceRequestDict",
+    "ActionGetOpenIdConnectProviderRequest",
+    "ActionGetOpenIdConnectProviderRequestDict",
+    "ActionGetOrganizationsAccessReportRequest",
+    "ActionGetOrganizationsAccessReportRequestDict",
+    "ActionGetOutboundWebIdentityFederationInfoRequest",
+    "ActionGetOutboundWebIdentityFederationInfoRequestDict",
+    "ActionGetPolicyRequest",
+    "ActionGetPolicyRequestDict",
+    "ActionGetPolicyVersionRequest",
+    "ActionGetPolicyVersionRequestDict",
+    "ActionGetRolePolicyRequest",
+    "ActionGetRolePolicyRequestDict",
+    "ActionGetRoleRequest",
+    "ActionGetRoleRequestDict",
+    "ActionGetRoleTemplateVersionRequest",
+    "ActionGetRoleTemplateVersionRequestDict",
+    "ActionGetSamlProviderRequest",
+    "ActionGetSamlProviderRequestDict",
+    "ActionGetServerCertificateRequest",
+    "ActionGetServerCertificateRequestDict",
+    "ActionGetServiceLastAccessedDetailsRequest",
+    "ActionGetServiceLastAccessedDetailsRequestDict",
+    "ActionGetServiceLastAccessedDetailsWithEntitiesRequest",
+    "ActionGetServiceLastAccessedDetailsWithEntitiesRequestDict",
+    "ActionGetServiceLinkedRoleDeletionStatusRequest",
+    "ActionGetServiceLinkedRoleDeletionStatusRequestDict",
+    "ActionGetSessionTokenRequest",
+    "ActionGetSessionTokenRequestDict",
+    "ActionGetSshPublicKeyRequest",
+    "ActionGetSshPublicKeyRequestDict",
+    "ActionGetUserPolicyRequest",
+    "ActionGetUserPolicyRequestDict",
+    "ActionGetUserRequest",
+    "ActionGetUserRequestDict",
+    "ActionGetWebIdentityTokenRequest",
+    "ActionGetWebIdentityTokenRequestDict",
+    "ActionListAccessKeysRequest",
+    "ActionListAccessKeysRequestDict",
+    "ActionListAccountAliasesRequest",
+    "ActionListAccountAliasesRequestDict",
+    "ActionListAttachedGroupPoliciesRequest",
+    "ActionListAttachedGroupPoliciesRequestDict",
+    "ActionListAttachedRolePoliciesRequest",
+    "ActionListAttachedRolePoliciesRequestDict",
+    "ActionListAttachedUserPoliciesRequest",
+    "ActionListAttachedUserPoliciesRequestDict",
+    "ActionListDelegationRequestsRequest",
+    "ActionListDelegationRequestsRequestDict",
+    "ActionListEntitiesForPolicyRequest",
+    "ActionListEntitiesForPolicyRequestDict",
+    "ActionListGroupPoliciesRequest",
+    "ActionListGroupPoliciesRequestDict",
+    "ActionListGroupsForUserRequest",
+    "ActionListGroupsForUserRequestDict",
+    "ActionListGroupsRequest",
+    "ActionListGroupsRequestDict",
+    "ActionListInstanceProfileTagsRequest",
+    "ActionListInstanceProfileTagsRequestDict",
+    "ActionListInstanceProfilesForRoleRequest",
+    "ActionListInstanceProfilesForRoleRequestDict",
+    "ActionListInstanceProfilesRequest",
+    "ActionListInstanceProfilesRequestDict",
+    "ActionListMfaDeviceTagsRequest",
+    "ActionListMfaDeviceTagsRequestDict",
+    "ActionListMfaDevicesRequest",
+    "ActionListMfaDevicesRequestDict",
+    "ActionListOpenIdConnectProviderTagsRequest",
+    "ActionListOpenIdConnectProviderTagsRequestDict",
+    "ActionListOpenIdConnectProvidersRequest",
+    "ActionListOpenIdConnectProvidersRequestDict",
+    "ActionListOrganizationsFeaturesRequest",
+    "ActionListOrganizationsFeaturesRequestDict",
+    "ActionListPoliciesGrantingServiceAccessRequest",
+    "ActionListPoliciesGrantingServiceAccessRequestDict",
+    "ActionListPoliciesRequest",
+    "ActionListPoliciesRequestDict",
+    "ActionListPolicyTagsRequest",
+    "ActionListPolicyTagsRequestDict",
+    "ActionListPolicyVersionsRequest",
+    "ActionListPolicyVersionsRequestDict",
+    "ActionListRolePoliciesRequest",
+    "ActionListRolePoliciesRequestDict",
+    "ActionListRoleTagsRequest",
+    "ActionListRoleTagsRequestDict",
+    "ActionListRolesRequest",
+    "ActionListRolesRequestDict",
+    "ActionListSamlProviderTagsRequest",
+    "ActionListSamlProviderTagsRequestDict",
+    "ActionListSamlProvidersRequest",
+    "ActionListSamlProvidersRequestDict",
+    "ActionListServerCertificateTagsRequest",
+    "ActionListServerCertificateTagsRequestDict",
+    "ActionListServerCertificatesRequest",
+    "ActionListServerCertificatesRequestDict",
+    "ActionListServiceSpecificCredentialsRequest",
+    "ActionListServiceSpecificCredentialsRequestDict",
+    "ActionListSigningCertificatesRequest",
+    "ActionListSigningCertificatesRequestDict",
+    "ActionListSshPublicKeysRequest",
+    "ActionListSshPublicKeysRequestDict",
+    "ActionListUserPoliciesRequest",
+    "ActionListUserPoliciesRequestDict",
+    "ActionListUserTagsRequest",
+    "ActionListUserTagsRequestDict",
+    "ActionListUsersRequest",
+    "ActionListUsersRequestDict",
+    "ActionListVirtualMfaDevicesRequest",
+    "ActionListVirtualMfaDevicesRequestDict",
+    "ActionPutAccountPropertiesRequest",
+    "ActionPutAccountPropertiesRequestDict",
+    "ActionPutGroupPolicyRequest",
+    "ActionPutGroupPolicyRequestDict",
+    "ActionPutRolePermissionsBoundaryRequest",
+    "ActionPutRolePermissionsBoundaryRequestDict",
+    "ActionPutRolePolicyRequest",
+    "ActionPutRolePolicyRequestDict",
+    "ActionPutUserPermissionsBoundaryRequest",
+    "ActionPutUserPermissionsBoundaryRequestDict",
+    "ActionPutUserPolicyRequest",
+    "ActionPutUserPolicyRequestDict",
+    "ActionRejectDelegationRequestRequest",
+    "ActionRejectDelegationRequestRequestDict",
+    "ActionRemoveClientIdFromOpenIdConnectProviderRequest",
+    "ActionRemoveClientIdFromOpenIdConnectProviderRequestDict",
+    "ActionRemoveRoleFromInstanceProfileRequest",
+    "ActionRemoveRoleFromInstanceProfileRequestDict",
+    "ActionRemoveUserFromGroupRequest",
+    "ActionRemoveUserFromGroupRequestDict",
+    "ActionResetServiceSpecificCredentialRequest",
+    "ActionResetServiceSpecificCredentialRequestDict",
+    "ActionResyncMfaDeviceRequest",
+    "ActionResyncMfaDeviceRequestDict",
+    "ActionSendDelegationTokenRequest",
+    "ActionSendDelegationTokenRequestDict",
+    "ActionSetDefaultPolicyVersionRequest",
+    "ActionSetDefaultPolicyVersionRequestDict",
+    "ActionSetSecurityTokenServicePreferencesRequest",
+    "ActionSetSecurityTokenServicePreferencesRequestDict",
+    "ActionSimulateCustomPolicyRequest",
+    "ActionSimulateCustomPolicyRequestDict",
+    "ActionSimulatePrincipalPolicyRequest",
+    "ActionSimulatePrincipalPolicyRequestDict",
+    "ActionTagInstanceProfileRequest",
+    "ActionTagInstanceProfileRequestDict",
+    "ActionTagMfaDeviceRequest",
+    "ActionTagMfaDeviceRequestDict",
+    "ActionTagOpenIdConnectProviderRequest",
+    "ActionTagOpenIdConnectProviderRequestDict",
+    "ActionTagPolicyRequest",
+    "ActionTagPolicyRequestDict",
+    "ActionTagRoleRequest",
+    "ActionTagRoleRequestDict",
+    "ActionTagSamlProviderRequest",
+    "ActionTagSamlProviderRequestDict",
+    "ActionTagServerCertificateRequest",
+    "ActionTagServerCertificateRequestDict",
+    "ActionTagUserRequest",
+    "ActionTagUserRequestDict",
+    "ActionUntagInstanceProfileRequest",
+    "ActionUntagInstanceProfileRequestDict",
+    "ActionUntagMfaDeviceRequest",
+    "ActionUntagMfaDeviceRequestDict",
+    "ActionUntagOpenIdConnectProviderRequest",
+    "ActionUntagOpenIdConnectProviderRequestDict",
+    "ActionUntagPolicyRequest",
+    "ActionUntagPolicyRequestDict",
+    "ActionUntagRoleRequest",
+    "ActionUntagRoleRequestDict",
+    "ActionUntagSamlProviderRequest",
+    "ActionUntagSamlProviderRequestDict",
+    "ActionUntagServerCertificateRequest",
+    "ActionUntagServerCertificateRequestDict",
+    "ActionUntagUserRequest",
+    "ActionUntagUserRequestDict",
+    "ActionUpdateAccessKeyRequest",
+    "ActionUpdateAccessKeyRequestDict",
+    "ActionUpdateAccountPasswordPolicyRequest",
+    "ActionUpdateAccountPasswordPolicyRequestDict",
+    "ActionUpdateAssumeRolePolicyRequest",
+    "ActionUpdateAssumeRolePolicyRequestDict",
+    "ActionUpdateDelegationRequestRequest",
+    "ActionUpdateDelegationRequestRequestDict",
+    "ActionUpdateGroupRequest",
+    "ActionUpdateGroupRequestDict",
+    "ActionUpdateLoginProfileRequest",
+    "ActionUpdateLoginProfileRequestDict",
+    "ActionUpdateOpenIdConnectProviderThumbprintRequest",
+    "ActionUpdateOpenIdConnectProviderThumbprintRequestDict",
+    "ActionUpdateRoleDescriptionRequest",
+    "ActionUpdateRoleDescriptionRequestDict",
+    "ActionUpdateRoleRequest",
+    "ActionUpdateRoleRequestDict",
+    "ActionUpdateSamlProviderRequest",
+    "ActionUpdateSamlProviderRequestDict",
+    "ActionUpdateServerCertificateRequest",
+    "ActionUpdateServerCertificateRequestDict",
+    "ActionUpdateServiceSpecificCredentialRequest",
+    "ActionUpdateServiceSpecificCredentialRequestDict",
+    "ActionUpdateSigningCertificateRequest",
+    "ActionUpdateSigningCertificateRequestDict",
+    "ActionUpdateSshPublicKeyRequest",
+    "ActionUpdateSshPublicKeyRequestDict",
+    "ActionUpdateUserRequest",
+    "ActionUpdateUserRequestDict",
+    "ActionUploadServerCertificateRequest",
+    "ActionUploadServerCertificateRequestDict",
+    "ActionUploadSigningCertificateRequest",
+    "ActionUploadSigningCertificateRequestDict",
+    "ActionUploadSshPublicKeyRequest",
+    "ActionUploadSshPublicKeyRequestDict",
+    "AddClientIdToOpenIdConnectProviderRequest",
+    "AddClientIdToOpenIdConnectProviderRequestDict",
+    "AddRoleToInstanceProfileRequest",
+    "AddRoleToInstanceProfileRequestDict",
+    "AddUserToGroupRequest",
+    "AddUserToGroupRequestDict",
+    "AssociateDelegationRequestRequest",
+    "AssociateDelegationRequestRequestDict",
+    "AssumeRoleRequest",
+    "AssumeRoleRequestDict",
+    "AssumeRoleResponse",
+    "AssumeRoleResponseDict",
+    "AssumeRoleWithSamlRequest",
+    "AssumeRoleWithSamlRequestDict",
+    "AssumeRoleWithSamlResponse",
+    "AssumeRoleWithSamlResponseDict",
+    "AssumeRoleWithWebIdentityRequest",
+    "AssumeRoleWithWebIdentityRequestDict",
+    "AssumeRoleWithWebIdentityResponse",
+    "AssumeRoleWithWebIdentityResponseDict",
+    "AssumeRootRequest",
+    "AssumeRootRequestDict",
+    "AssumeRootResponse",
+    "AssumeRootResponseDict",
+    "AssumedRoleUser",
+    "AssumedRoleUserDict",
+    "AttachGroupPolicyRequest",
+    "AttachGroupPolicyRequestDict",
+    "AttachRolePolicyRequest",
+    "AttachRolePolicyRequestDict",
+    "AttachUserPolicyRequest",
+    "AttachUserPolicyRequestDict",
+    "AttachedPermissionsBoundary",
+    "AttachedPermissionsBoundaryDict",
+    "AttachedPolicy",
+    "AttachedPolicyDict",
+    "AttributeMapping",
+    "AttributeMappingDict",
+    "ChangePasswordRequest",
+    "ChangePasswordRequestDict",
+    "ConcurrentModificationException",
+    "ConcurrentModificationExceptionDict",
+    "ConcurrentModificationExceptionError",
+    "ConcurrentModificationExceptionErrorDict",
+    "ContextEntry",
+    "ContextEntryDict",
+    "CreateAccessKeyRequest",
+    "CreateAccessKeyRequestDict",
+    "CreateAccessKeyResponse",
+    "CreateAccessKeyResponseDict",
+    "CreateAccountAliasRequest",
+    "CreateAccountAliasRequestDict",
+    "CreateDelegationRequestRequest",
+    "CreateDelegationRequestRequestDict",
+    "CreateDelegationRequestResponse",
+    "CreateDelegationRequestResponseDict",
+    "CreateGroupRequest",
+    "CreateGroupRequestDict",
+    "CreateGroupResponse",
+    "CreateGroupResponseDict",
+    "CreateInstanceProfileRequest",
+    "CreateInstanceProfileRequestDict",
+    "CreateInstanceProfileResponse",
+    "CreateInstanceProfileResponseDict",
+    "CreateLoginProfileRequest",
+    "CreateLoginProfileRequestDict",
+    "CreateLoginProfileResponse",
+    "CreateLoginProfileResponseDict",
+    "CreateOpenIdConnectProviderRequest",
+    "CreateOpenIdConnectProviderRequestDict",
+    "CreateOpenIdConnectProviderResponse",
+    "CreateOpenIdConnectProviderResponseDict",
+    "CreatePolicyRequest",
+    "CreatePolicyRequestDict",
+    "CreatePolicyResponse",
+    "CreatePolicyResponseDict",
+    "CreatePolicyVersionRequest",
+    "CreatePolicyVersionRequestDict",
+    "CreatePolicyVersionResponse",
+    "CreatePolicyVersionResponseDict",
+    "CreateRoleRequest",
+    "CreateRoleRequestDict",
+    "CreateRoleResponse",
+    "CreateRoleResponseDict",
+    "CreateSamlProviderRequest",
+    "CreateSamlProviderRequestDict",
+    "CreateSamlProviderResponse",
+    "CreateSamlProviderResponseDict",
+    "CreateServiceLinkedRoleRequest",
+    "CreateServiceLinkedRoleRequestDict",
+    "CreateServiceLinkedRoleResponse",
+    "CreateServiceLinkedRoleResponseDict",
+    "CreateServiceSpecificCredentialRequest",
+    "CreateServiceSpecificCredentialRequestDict",
+    "CreateServiceSpecificCredentialResponse",
+    "CreateServiceSpecificCredentialResponseDict",
+    "CreateUserRequest",
+    "CreateUserRequestDict",
+    "CreateUserResponse",
+    "CreateUserResponseDict",
+    "CreateVirtualMfaDeviceRequest",
+    "CreateVirtualMfaDeviceRequestDict",
+    "CreateVirtualMfaDeviceResponse",
+    "CreateVirtualMfaDeviceResponseDict",
+    "CredentialReportExpiredException",
+    "CredentialReportExpiredExceptionDict",
+    "CredentialReportExpiredExceptionError",
+    "CredentialReportExpiredExceptionErrorDict",
+    "CredentialReportNotReadyException",
+    "CredentialReportNotReadyExceptionDict",
+    "CredentialReportNotReadyExceptionError",
+    "CredentialReportNotReadyExceptionErrorDict",
+    "CredentialSummary",
+    "CredentialSummaryDict",
+    "Credentials",
+    "CredentialsDict",
+    "CrlDetail",
+    "CrlDetailDict",
+    "CrlDetailResponse",
+    "CrlDetailResponseDict",
+    "CrlRequest",
+    "CrlRequestDict",
+    "CrlsRequest",
+    "CrlsRequestDict",
+    "DeactivateMfaDeviceRequest",
+    "DeactivateMfaDeviceRequestDict",
+    "DecodeAuthorizationMessageRequest",
+    "DecodeAuthorizationMessageRequestDict",
+    "DecodeAuthorizationMessageResponse",
+    "DecodeAuthorizationMessageResponseDict",
+    "DelegationPermission",
+    "DelegationPermissionDict",
+    "DelegationRequest",
+    "DelegationRequestDict",
+    "DeleteAccessKeyRequest",
+    "DeleteAccessKeyRequestDict",
+    "DeleteAccountAliasRequest",
+    "DeleteAccountAliasRequestDict",
+    "DeleteAttributeMappingResponse",
+    "DeleteAttributeMappingResponseDict",
+    "DeleteConflictException",
+    "DeleteConflictExceptionDict",
+    "DeleteConflictExceptionError",
+    "DeleteConflictExceptionErrorDict",
+    "DeleteGroupPolicyRequest",
+    "DeleteGroupPolicyRequestDict",
+    "DeleteGroupRequest",
+    "DeleteGroupRequestDict",
+    "DeleteInstanceProfileRequest",
+    "DeleteInstanceProfileRequestDict",
+    "DeleteLoginProfileRequest",
+    "DeleteLoginProfileRequestDict",
+    "DeleteOpenIdConnectProviderRequest",
+    "DeleteOpenIdConnectProviderRequestDict",
+    "DeletePolicyRequest",
+    "DeletePolicyRequestDict",
+    "DeletePolicyVersionRequest",
+    "DeletePolicyVersionRequestDict",
+    "DeleteRolePermissionsBoundaryRequest",
+    "DeleteRolePermissionsBoundaryRequestDict",
+    "DeleteRolePolicyRequest",
+    "DeleteRolePolicyRequestDict",
+    "DeleteRoleRequest",
+    "DeleteRoleRequestDict",
+    "DeleteSamlProviderRequest",
+    "DeleteSamlProviderRequestDict",
+    "DeleteServerCertificateRequest",
+    "DeleteServerCertificateRequestDict",
+    "DeleteServiceLinkedRoleRequest",
+    "DeleteServiceLinkedRoleRequestDict",
+    "DeleteServiceLinkedRoleResponse",
+    "DeleteServiceLinkedRoleResponseDict",
+    "DeleteServiceSpecificCredentialRequest",
+    "DeleteServiceSpecificCredentialRequestDict",
+    "DeleteSigningCertificateRequest",
+    "DeleteSigningCertificateRequestDict",
+    "DeleteSshPublicKeyRequest",
+    "DeleteSshPublicKeyRequestDict",
+    "DeleteUserPermissionsBoundaryRequest",
+    "DeleteUserPermissionsBoundaryRequestDict",
+    "DeleteUserPolicyRequest",
+    "DeleteUserPolicyRequestDict",
+    "DeleteUserRequest",
+    "DeleteUserRequestDict",
+    "DeleteVirtualMfaDeviceRequest",
+    "DeleteVirtualMfaDeviceRequestDict",
+    "DeletionTaskFailureReasonType",
+    "DeletionTaskFailureReasonTypeDict",
+    "DetachGroupPolicyRequest",
+    "DetachGroupPolicyRequestDict",
+    "DetachRolePolicyRequest",
+    "DetachRolePolicyRequestDict",
+    "DetachUserPolicyRequest",
+    "DetachUserPolicyRequestDict",
+    "DisableOrganizationsRootCredentialsManagementResponse",
+    "DisableOrganizationsRootCredentialsManagementResponseDict",
+    "DisableOrganizationsRootSessionsResponse",
+    "DisableOrganizationsRootSessionsResponseDict",
+    "DuplicateSshPublicKeyException",
+    "DuplicateSshPublicKeyExceptionDict",
+    "DuplicateSshPublicKeyExceptionError",
+    "DuplicateSshPublicKeyExceptionErrorDict",
+    "EnableMfaDeviceRequest",
+    "EnableMfaDeviceRequestDict",
+    "EnableOrganizationsRootCredentialsManagementResponse",
+    "EnableOrganizationsRootCredentialsManagementResponseDict",
+    "EnableOrganizationsRootSessionsResponse",
+    "EnableOrganizationsRootSessionsResponseDict",
+    "EnableOutboundWebIdentityFederationResponse",
+    "EnableOutboundWebIdentityFederationResponseDict",
+    "EntityAlreadyExistsException",
+    "EntityAlreadyExistsExceptionDict",
+    "EntityAlreadyExistsExceptionError",
+    "EntityAlreadyExistsExceptionErrorDict",
+    "EntityDetails",
+    "EntityDetailsDict",
+    "EntityInfo",
+    "EntityInfoDict",
+    "EntityTemporarilyUnmodifiableException",
+    "EntityTemporarilyUnmodifiableExceptionDict",
+    "EntityTemporarilyUnmodifiableExceptionError",
+    "EntityTemporarilyUnmodifiableExceptionErrorDict",
+    "ErrorDetails",
+    "ErrorDetailsDict",
+    "EvaluationResult",
+    "EvaluationResultDict",
+    "ExpiredTokenException",
+    "ExpiredTokenExceptionDict",
+    "ExpiredTokenExceptionError",
+    "ExpiredTokenExceptionErrorDict",
+    "ExpiredTradeInTokenException",
+    "ExpiredTradeInTokenExceptionDict",
+    "ExpiredTradeInTokenExceptionError",
+    "ExpiredTradeInTokenExceptionErrorDict",
+    "FeatureDisabledException",
+    "FeatureDisabledExceptionDict",
+    "FeatureDisabledExceptionError",
+    "FeatureDisabledExceptionErrorDict",
+    "FeatureEnabledException",
+    "FeatureEnabledExceptionDict",
+    "FeatureEnabledExceptionError",
+    "FeatureEnabledExceptionErrorDict",
+    "FederatedUser",
+    "FederatedUserDict",
+    "GenerateCredentialReportResponse",
+    "GenerateCredentialReportResponseDict",
+    "GenerateOrganizationsAccessReportRequest",
+    "GenerateOrganizationsAccessReportRequestDict",
+    "GenerateOrganizationsAccessReportResponse",
+    "GenerateOrganizationsAccessReportResponseDict",
+    "GenerateServiceLastAccessedDetailsRequest",
+    "GenerateServiceLastAccessedDetailsRequestDict",
+    "GenerateServiceLastAccessedDetailsResponse",
+    "GenerateServiceLastAccessedDetailsResponseDict",
+    "GetAccessKeyInfoRequest",
+    "GetAccessKeyInfoRequestDict",
+    "GetAccessKeyInfoResponse",
+    "GetAccessKeyInfoResponseDict",
+    "GetAccessKeyLastUsedRequest",
+    "GetAccessKeyLastUsedRequestDict",
+    "GetAccessKeyLastUsedResponse",
+    "GetAccessKeyLastUsedResponseDict",
+    "GetAccountAuthorizationDetailsRequest",
+    "GetAccountAuthorizationDetailsRequestDict",
+    "GetAccountAuthorizationDetailsResponse",
+    "GetAccountAuthorizationDetailsResponseDict",
+    "GetAccountPasswordPolicyResponse",
+    "GetAccountPasswordPolicyResponseDict",
+    "GetAccountPropertiesResponse",
+    "GetAccountPropertiesResponseDict",
+    "GetAccountSummaryResponse",
+    "GetAccountSummaryResponseDict",
+    "GetCallerIdentityResponse",
+    "GetCallerIdentityResponseDict",
+    "GetContextKeysForCustomPolicyRequest",
+    "GetContextKeysForCustomPolicyRequestDict",
+    "GetContextKeysForPolicyResponse",
+    "GetContextKeysForPolicyResponseDict",
+    "GetContextKeysForPrincipalPolicyRequest",
+    "GetContextKeysForPrincipalPolicyRequestDict",
+    "GetCredentialReportResponse",
+    "GetCredentialReportResponseDict",
+    "GetDelegatedAccessTokenRequest",
+    "GetDelegatedAccessTokenRequestDict",
+    "GetDelegatedAccessTokenResponse",
+    "GetDelegatedAccessTokenResponseDict",
+    "GetDelegationRequestRequest",
+    "GetDelegationRequestRequestDict",
+    "GetDelegationRequestResponse",
+    "GetDelegationRequestResponseDict",
+    "GetFederationTokenRequest",
+    "GetFederationTokenRequestDict",
+    "GetFederationTokenResponse",
+    "GetFederationTokenResponseDict",
+    "GetGroupPolicyRequest",
+    "GetGroupPolicyRequestDict",
+    "GetGroupPolicyResponse",
+    "GetGroupPolicyResponseDict",
+    "GetGroupRequest",
+    "GetGroupRequestDict",
+    "GetGroupResponse",
+    "GetGroupResponseDict",
+    "GetHumanReadableSummaryRequest",
+    "GetHumanReadableSummaryRequestDict",
+    "GetHumanReadableSummaryResponse",
+    "GetHumanReadableSummaryResponseDict",
+    "GetInstanceProfileRequest",
+    "GetInstanceProfileRequestDict",
+    "GetInstanceProfileResponse",
+    "GetInstanceProfileResponseDict",
+    "GetLoginProfileRequest",
+    "GetLoginProfileRequestDict",
+    "GetLoginProfileResponse",
+    "GetLoginProfileResponseDict",
+    "GetMfaDeviceRequest",
+    "GetMfaDeviceRequestDict",
+    "GetMfaDeviceResponse",
+    "GetMfaDeviceResponseDict",
+    "GetOpenIdConnectProviderRequest",
+    "GetOpenIdConnectProviderRequestDict",
+    "GetOpenIdConnectProviderResponse",
+    "GetOpenIdConnectProviderResponseDict",
+    "GetOrganizationsAccessReportRequest",
+    "GetOrganizationsAccessReportRequestDict",
+    "GetOrganizationsAccessReportResponse",
+    "GetOrganizationsAccessReportResponseDict",
+    "GetOutboundWebIdentityFederationInfoResponse",
+    "GetOutboundWebIdentityFederationInfoResponseDict",
+    "GetPolicyRequest",
+    "GetPolicyRequestDict",
+    "GetPolicyResponse",
+    "GetPolicyResponseDict",
+    "GetPolicyVersionRequest",
+    "GetPolicyVersionRequestDict",
+    "GetPolicyVersionResponse",
+    "GetPolicyVersionResponseDict",
+    "GetRolePolicyRequest",
+    "GetRolePolicyRequestDict",
+    "GetRolePolicyResponse",
+    "GetRolePolicyResponseDict",
+    "GetRoleRequest",
+    "GetRoleRequestDict",
+    "GetRoleResponse",
+    "GetRoleResponseDict",
+    "GetRoleTemplateVersionRequest",
+    "GetRoleTemplateVersionRequestDict",
+    "GetRoleTemplateVersionResponse",
+    "GetRoleTemplateVersionResponseDict",
+    "GetSamlProviderRequest",
+    "GetSamlProviderRequestDict",
+    "GetSamlProviderResponse",
+    "GetSamlProviderResponseDict",
+    "GetServerCertificateRequest",
+    "GetServerCertificateRequestDict",
+    "GetServerCertificateResponse",
+    "GetServerCertificateResponseDict",
+    "GetServiceLastAccessedDetailsRequest",
+    "GetServiceLastAccessedDetailsRequestDict",
+    "GetServiceLastAccessedDetailsResponse",
+    "GetServiceLastAccessedDetailsResponseDict",
+    "GetServiceLastAccessedDetailsWithEntitiesRequest",
+    "GetServiceLastAccessedDetailsWithEntitiesRequestDict",
+    "GetServiceLastAccessedDetailsWithEntitiesResponse",
+    "GetServiceLastAccessedDetailsWithEntitiesResponseDict",
+    "GetServiceLinkedRoleDeletionStatusRequest",
+    "GetServiceLinkedRoleDeletionStatusRequestDict",
+    "GetServiceLinkedRoleDeletionStatusResponse",
+    "GetServiceLinkedRoleDeletionStatusResponseDict",
+    "GetSessionTokenRequest",
+    "GetSessionTokenRequestDict",
+    "GetSessionTokenResponse",
+    "GetSessionTokenResponseDict",
+    "GetSshPublicKeyRequest",
+    "GetSshPublicKeyRequestDict",
+    "GetSshPublicKeyResponse",
+    "GetSshPublicKeyResponseDict",
+    "GetUserPolicyRequest",
+    "GetUserPolicyRequestDict",
+    "GetUserPolicyResponse",
+    "GetUserPolicyResponseDict",
+    "GetUserRequest",
+    "GetUserRequestDict",
+    "GetUserResponse",
+    "GetUserResponseDict",
+    "GetWebIdentityTokenRequest",
+    "GetWebIdentityTokenRequestDict",
+    "GetWebIdentityTokenResponse",
+    "GetWebIdentityTokenResponseDict",
+    "Group",
+    "GroupDetail",
+    "GroupDetailDict",
+    "GroupDict",
+    "IdpRejectedClaimException",
+    "IdpRejectedClaimExceptionDict",
+    "IdpRejectedClaimExceptionError",
+    "IdpRejectedClaimExceptionErrorDict",
+    "InlinePolicy",
+    "InlinePolicyDict",
+    "InlinePolicyIdentifierType",
+    "InlinePolicyIdentifierTypeDict",
+    "InstanceProfile",
+    "InstanceProfileDict",
+    "InstanceProperty",
+    "InstancePropertyDict",
+    "InvalidAuthenticationCodeException",
+    "InvalidAuthenticationCodeExceptionDict",
+    "InvalidAuthenticationCodeExceptionError",
+    "InvalidAuthenticationCodeExceptionErrorDict",
+    "InvalidAuthorizationMessageException",
+    "InvalidAuthorizationMessageExceptionDict",
+    "InvalidAuthorizationMessageExceptionError",
+    "InvalidAuthorizationMessageExceptionErrorDict",
+    "InvalidCertificateException",
+    "InvalidCertificateExceptionDict",
+    "InvalidCertificateExceptionError",
+    "InvalidCertificateExceptionErrorDict",
+    "InvalidInputException",
+    "InvalidInputExceptionDict",
+    "InvalidInputExceptionError",
+    "InvalidInputExceptionErrorDict",
+    "InvalidUserTypeException",
+    "InvalidUserTypeExceptionDict",
+    "InvalidUserTypeExceptionError",
+    "InvalidUserTypeExceptionErrorDict",
+    "JwtPayloadSizeExceededException",
+    "JwtPayloadSizeExceededExceptionDict",
+    "JwtPayloadSizeExceededExceptionError",
+    "JwtPayloadSizeExceededExceptionErrorDict",
+    "LimitExceededException",
+    "LimitExceededExceptionDict",
+    "LimitExceededExceptionError",
+    "LimitExceededExceptionErrorDict",
+    "ListAccessKeysRequest",
+    "ListAccessKeysRequestDict",
+    "ListAccessKeysResponse",
+    "ListAccessKeysResponseDict",
+    "ListAccountAliasesRequest",
+    "ListAccountAliasesRequestDict",
+    "ListAccountAliasesResponse",
+    "ListAccountAliasesResponseDict",
+    "ListAttachedGroupPoliciesRequest",
+    "ListAttachedGroupPoliciesRequestDict",
+    "ListAttachedGroupPoliciesResponse",
+    "ListAttachedGroupPoliciesResponseDict",
+    "ListAttachedRolePoliciesRequest",
+    "ListAttachedRolePoliciesRequestDict",
+    "ListAttachedRolePoliciesResponse",
+    "ListAttachedRolePoliciesResponseDict",
+    "ListAttachedUserPoliciesRequest",
+    "ListAttachedUserPoliciesRequestDict",
+    "ListAttachedUserPoliciesResponse",
+    "ListAttachedUserPoliciesResponseDict",
+    "ListCrlsResponse",
+    "ListCrlsResponseDict",
+    "ListDelegationRequestsRequest",
+    "ListDelegationRequestsRequestDict",
+    "ListDelegationRequestsResponse",
+    "ListDelegationRequestsResponseDict",
+    "ListEntitiesForPolicyRequest",
+    "ListEntitiesForPolicyRequestDict",
+    "ListEntitiesForPolicyResponse",
+    "ListEntitiesForPolicyResponseDict",
+    "ListGroupPoliciesRequest",
+    "ListGroupPoliciesRequestDict",
+    "ListGroupPoliciesResponse",
+    "ListGroupPoliciesResponseDict",
+    "ListGroupsForUserRequest",
+    "ListGroupsForUserRequestDict",
+    "ListGroupsForUserResponse",
+    "ListGroupsForUserResponseDict",
+    "ListGroupsRequest",
+    "ListGroupsRequestDict",
+    "ListGroupsResponse",
+    "ListGroupsResponseDict",
+    "ListInstanceProfileTagsRequest",
+    "ListInstanceProfileTagsRequestDict",
+    "ListInstanceProfileTagsResponse",
+    "ListInstanceProfileTagsResponseDict",
+    "ListInstanceProfilesForRoleRequest",
+    "ListInstanceProfilesForRoleRequestDict",
+    "ListInstanceProfilesForRoleResponse",
+    "ListInstanceProfilesForRoleResponseDict",
+    "ListInstanceProfilesRequest",
+    "ListInstanceProfilesRequestDict",
+    "ListInstanceProfilesResponse",
+    "ListInstanceProfilesResponseDict",
+    "ListMfaDeviceTagsRequest",
+    "ListMfaDeviceTagsRequestDict",
+    "ListMfaDeviceTagsResponse",
+    "ListMfaDeviceTagsResponseDict",
+    "ListMfaDevicesRequest",
+    "ListMfaDevicesRequestDict",
+    "ListMfaDevicesResponse",
+    "ListMfaDevicesResponseDict",
+    "ListOpenIdConnectProviderTagsRequest",
+    "ListOpenIdConnectProviderTagsRequestDict",
+    "ListOpenIdConnectProviderTagsResponse",
+    "ListOpenIdConnectProviderTagsResponseDict",
+    "ListOpenIdConnectProvidersResponse",
+    "ListOpenIdConnectProvidersResponseDict",
+    "ListOrganizationsFeaturesResponse",
+    "ListOrganizationsFeaturesResponseDict",
+    "ListPoliciesGrantingServiceAccessEntry",
+    "ListPoliciesGrantingServiceAccessEntryDict",
+    "ListPoliciesGrantingServiceAccessRequest",
+    "ListPoliciesGrantingServiceAccessRequestDict",
+    "ListPoliciesGrantingServiceAccessResponse",
+    "ListPoliciesGrantingServiceAccessResponseDict",
+    "ListPoliciesRequest",
+    "ListPoliciesRequestDict",
+    "ListPoliciesResponse",
+    "ListPoliciesResponseDict",
+    "ListPolicyTagsRequest",
+    "ListPolicyTagsRequestDict",
+    "ListPolicyTagsResponse",
+    "ListPolicyTagsResponseDict",
+    "ListPolicyVersionsRequest",
+    "ListPolicyVersionsRequestDict",
+    "ListPolicyVersionsResponse",
+    "ListPolicyVersionsResponseDict",
+    "ListProfilesResponse",
+    "ListProfilesResponseDict",
+    "ListRolePoliciesRequest",
+    "ListRolePoliciesRequestDict",
+    "ListRolePoliciesResponse",
+    "ListRolePoliciesResponseDict",
+    "ListRoleTagsRequest",
+    "ListRoleTagsRequestDict",
+    "ListRoleTagsResponse",
+    "ListRoleTagsResponseDict",
+    "ListRolesRequest",
+    "ListRolesRequestDict",
+    "ListRolesResponse",
+    "ListRolesResponseDict",
+    "ListSamlProviderTagsRequest",
+    "ListSamlProviderTagsRequestDict",
+    "ListSamlProviderTagsResponse",
+    "ListSamlProviderTagsResponseDict",
+    "ListSamlProvidersResponse",
+    "ListSamlProvidersResponseDict",
+    "ListServerCertificateTagsRequest",
+    "ListServerCertificateTagsRequestDict",
+    "ListServerCertificateTagsResponse",
+    "ListServerCertificateTagsResponseDict",
+    "ListServerCertificatesRequest",
+    "ListServerCertificatesRequestDict",
+    "ListServerCertificatesResponse",
+    "ListServerCertificatesResponseDict",
+    "ListServiceSpecificCredentialsRequest",
+    "ListServiceSpecificCredentialsRequestDict",
+    "ListServiceSpecificCredentialsResponse",
+    "ListServiceSpecificCredentialsResponseDict",
+    "ListSigningCertificatesRequest",
+    "ListSigningCertificatesRequestDict",
+    "ListSigningCertificatesResponse",
+    "ListSigningCertificatesResponseDict",
+    "ListSshPublicKeysRequest",
+    "ListSshPublicKeysRequestDict",
+    "ListSshPublicKeysResponse",
+    "ListSshPublicKeysResponseDict",
+    "ListSubjectsResponse",
+    "ListSubjectsResponseDict",
+    "ListTagsForResourceResponse",
+    "ListTagsForResourceResponseDict",
+    "ListTrustAnchorsResponse",
+    "ListTrustAnchorsResponseDict",
+    "ListUserPoliciesRequest",
+    "ListUserPoliciesRequestDict",
+    "ListUserPoliciesResponse",
+    "ListUserPoliciesResponseDict",
+    "ListUserTagsRequest",
+    "ListUserTagsRequestDict",
+    "ListUserTagsResponse",
+    "ListUserTagsResponseDict",
+    "ListUsersRequest",
+    "ListUsersRequestDict",
+    "ListUsersResponse",
+    "ListUsersResponseDict",
+    "ListVirtualMfaDevicesRequest",
+    "ListVirtualMfaDevicesRequestDict",
+    "ListVirtualMfaDevicesResponse",
+    "ListVirtualMfaDevicesResponseDict",
+    "LoginProfile",
+    "LoginProfileDict",
+    "MalformedPolicyDocumentException",
+    "MalformedPolicyDocumentExceptionDict",
+    "MalformedPolicyDocumentExceptionError",
+    "MalformedPolicyDocumentExceptionErrorDict",
+    "ManagedPolicyDetail",
+    "ManagedPolicyDetailDict",
+    "MappingRule",
+    "MappingRuleDict",
+    "MfaDevice",
+    "MfaDeviceDict",
+    "NoSuchEntityException",
+    "NoSuchEntityExceptionDict",
+    "NoSuchEntityExceptionError",
+    "NoSuchEntityExceptionErrorDict",
+    "NotificationSetting",
+    "NotificationSettingDetail",
+    "NotificationSettingDetailDict",
+    "NotificationSettingDict",
+    "NotificationSettingKey",
+    "NotificationSettingKeyDict",
+    "OpenIdConnectProviderListEntry",
+    "OpenIdConnectProviderListEntryDict",
+    "OrderedOrganizationPolicyType",
+    "OrderedOrganizationPolicyTypeDict",
+    "OrganizationsDecisionDetail",
+    "OrganizationsDecisionDetailDict",
+    "OutboundWebIdentityFederationDisabledException",
+    "OutboundWebIdentityFederationDisabledExceptionDict",
+    "OutboundWebIdentityFederationDisabledExceptionError",
+    "OutboundWebIdentityFederationDisabledExceptionErrorDict",
+    "ParameterDefinition",
+    "ParameterDefinitionDict",
+    "PasswordPolicy",
+    "PasswordPolicyDict",
+    "PasswordPolicyViolationException",
+    "PasswordPolicyViolationExceptionDict",
+    "PasswordPolicyViolationExceptionError",
+    "PasswordPolicyViolationExceptionErrorDict",
+    "PermissionsBoundaryDecisionDetail",
+    "PermissionsBoundaryDecisionDetailDict",
+    "Policy",
+    "PolicyDescriptorType",
+    "PolicyDescriptorTypeDict",
+    "PolicyDetail",
+    "PolicyDetailDict",
+    "PolicyDict",
+    "PolicyEvaluationException",
+    "PolicyEvaluationExceptionDict",
+    "PolicyEvaluationExceptionError",
+    "PolicyEvaluationExceptionErrorDict",
+    "PolicyGrantingServiceAccess",
+    "PolicyGrantingServiceAccessDict",
+    "PolicyGroup",
+    "PolicyGroupDict",
+    "PolicyIdentifier",
+    "PolicyIdentifierDict",
+    "PolicyParameter",
+    "PolicyParameterDict",
+    "PolicyRole",
+    "PolicyRoleDict",
+    "PolicyUser",
+    "PolicyUserDict",
+    "PolicyVersion",
+    "PolicyVersionDict",
+    "Position",
+    "PositionDict",
+    "ProfileDetail",
+    "ProfileDetailDict",
+    "ProfileDetailResponse",
+    "ProfileDetailResponseDict",
+    "ProfileRequest",
+    "ProfileRequestDict",
+    "ProfilesMappingsRequest",
+    "ProfilesMappingsRequestDict",
+    "ProfilesRequest",
+    "ProfilesRequestDict",
+    "ProvidedContext",
+    "ProvidedContextDict",
+    "PutAccountPropertiesRequest",
+    "PutAccountPropertiesRequestDict",
+    "PutAttributeMappingResponse",
+    "PutAttributeMappingResponseDict",
+    "PutGroupPolicyRequest",
+    "PutGroupPolicyRequestDict",
+    "PutNotificationSettingsResponse",
+    "PutNotificationSettingsResponseDict",
+    "PutNotificationsSettingsRequest",
+    "PutNotificationsSettingsRequestDict",
+    "PutRolePermissionsBoundaryRequest",
+    "PutRolePermissionsBoundaryRequestDict",
+    "PutRolePolicyRequest",
+    "PutRolePolicyRequestDict",
+    "PutUserPermissionsBoundaryRequest",
+    "PutUserPermissionsBoundaryRequestDict",
+    "PutUserPolicyRequest",
+    "PutUserPolicyRequestDict",
+    "RegionDisabledException",
+    "RegionDisabledExceptionDict",
+    "RegionDisabledExceptionError",
+    "RegionDisabledExceptionErrorDict",
+    "RejectDelegationRequestRequest",
+    "RejectDelegationRequestRequestDict",
+    "RemoveClientIdFromOpenIdConnectProviderRequest",
+    "RemoveClientIdFromOpenIdConnectProviderRequestDict",
+    "RemoveRoleFromInstanceProfileRequest",
+    "RemoveRoleFromInstanceProfileRequestDict",
+    "RemoveUserFromGroupRequest",
+    "RemoveUserFromGroupRequestDict",
+    "ReplacementValueEntry",
+    "ReplacementValueEntryDict",
+    "ReportGenerationLimitExceededException",
+    "ReportGenerationLimitExceededExceptionDict",
+    "ReportGenerationLimitExceededExceptionError",
+    "ReportGenerationLimitExceededExceptionErrorDict",
+    "ResetNotificationSettingsResponse",
+    "ResetNotificationSettingsResponseDict",
+    "ResetNotificationsSettingsRequest",
+    "ResetNotificationsSettingsRequestDict",
+    "ResetServiceSpecificCredentialRequest",
+    "ResetServiceSpecificCredentialRequestDict",
+    "ResetServiceSpecificCredentialResponse",
+    "ResetServiceSpecificCredentialResponseDict",
+    "ResourceNotFoundException",
+    "ResourceNotFoundExceptionDict",
+    "ResourceNotFoundExceptionError",
+    "ResourceNotFoundExceptionErrorDict",
+    "ResourceSpecificResult",
+    "ResourceSpecificResultDict",
+    "ResyncMfaDeviceRequest",
+    "ResyncMfaDeviceRequestDict",
+    "Role",
+    "RoleDetail",
+    "RoleDetailDict",
+    "RoleDict",
+    "RoleLastUsed",
+    "RoleLastUsedDict",
+    "RoleTemplateVersion",
+    "RoleTemplateVersionDict",
+    "RoleUsageType",
+    "RoleUsageTypeDict",
+    "RolesanywhereTag",
+    "RolesanywhereTagDict",
+    "SamlPrivateKey",
+    "SamlPrivateKeyDict",
+    "SamlProviderListEntry",
+    "SamlProviderListEntryDict",
+    "SendDelegationTokenRequest",
+    "SendDelegationTokenRequestDict",
+    "ServerCertificate",
+    "ServerCertificateDict",
+    "ServerCertificateMetadata",
+    "ServerCertificateMetadataDict",
+    "ServiceFailureException",
+    "ServiceFailureExceptionDict",
+    "ServiceFailureExceptionError",
+    "ServiceFailureExceptionErrorDict",
+    "ServiceLastAccessed",
+    "ServiceLastAccessedDict",
+    "ServiceSpecificCredential",
+    "ServiceSpecificCredentialDict",
+    "ServiceSpecificCredentialMetadata",
+    "ServiceSpecificCredentialMetadataDict",
+    "ServiceUnavailableException",
+    "ServiceUnavailableExceptionDict",
+    "ServiceUnavailableExceptionError",
+    "ServiceUnavailableExceptionErrorDict",
+    "SetDefaultPolicyVersionRequest",
+    "SetDefaultPolicyVersionRequestDict",
+    "SetSecurityTokenServicePreferencesRequest",
+    "SetSecurityTokenServicePreferencesRequestDict",
+    "SigningCertificate",
+    "SigningCertificateDict",
+    "SimulateCustomPolicyRequest",
+    "SimulateCustomPolicyRequestDict",
+    "SimulatePolicyResponse",
+    "SimulatePolicyResponseDict",
+    "SimulatePrincipalPolicyRequest",
+    "SimulatePrincipalPolicyRequestDict",
+    "Source",
+    "SourceData",
+    "SourceDataDict",
+    "SourceDict",
+    "SourceRoleTemplate",
+    "SourceRoleTemplateDict",
+    "SshPublicKey",
+    "SshPublicKeyDict",
+    "SshPublicKeyMetadata",
+    "SshPublicKeyMetadataDict",
+    "Statement",
+    "StatementDict",
+    "StsTag",
+    "StsTagDict",
+    "SubjectDetail",
+    "SubjectDetailDict",
+    "SubjectDetailResponse",
+    "SubjectDetailResponseDict",
+    "SubjectSummary",
+    "SubjectSummaryDict",
+    "TagInstanceProfileRequest",
+    "TagInstanceProfileRequestDict",
+    "TagMfaDeviceRequest",
+    "TagMfaDeviceRequestDict",
+    "TagModel",
+    "TagModelDict",
+    "TagOpenIdConnectProviderRequest",
+    "TagOpenIdConnectProviderRequestDict",
+    "TagPolicyRequest",
+    "TagPolicyRequestDict",
+    "TagResourceRequest",
+    "TagResourceRequestDict",
+    "TagRoleRequest",
+    "TagRoleRequestDict",
+    "TagSamlProviderRequest",
+    "TagSamlProviderRequestDict",
+    "TagServerCertificateRequest",
+    "TagServerCertificateRequestDict",
+    "TagTemplate",
+    "TagTemplateDict",
+    "TagUserRequest",
+    "TagUserRequestDict",
+    "TooManyTagsException",
+    "TooManyTagsExceptionDict",
+    "TooManyTagsExceptionError",
+    "TooManyTagsExceptionErrorDict",
+    "TrackedActionLastAccessed",
+    "TrackedActionLastAccessedDict",
+    "TrustAnchorDetail",
+    "TrustAnchorDetailDict",
+    "TrustAnchorDetailResponse",
+    "TrustAnchorDetailResponseDict",
+    "TrustanchorRequest",
+    "TrustanchorRequestDict",
+    "TrustanchorsRequest",
+    "TrustanchorsRequestDict",
+    "UnmodifiableEntityException",
+    "UnmodifiableEntityExceptionDict",
+    "UnmodifiableEntityExceptionError",
+    "UnmodifiableEntityExceptionErrorDict",
+    "UnrecognizedPublicKeyEncodingException",
+    "UnrecognizedPublicKeyEncodingExceptionDict",
+    "UnrecognizedPublicKeyEncodingExceptionError",
+    "UnrecognizedPublicKeyEncodingExceptionErrorDict",
+    "UntagInstanceProfileRequest",
+    "UntagInstanceProfileRequestDict",
+    "UntagMfaDeviceRequest",
+    "UntagMfaDeviceRequestDict",
+    "UntagOpenIdConnectProviderRequest",
+    "UntagOpenIdConnectProviderRequestDict",
+    "UntagPolicyRequest",
+    "UntagPolicyRequestDict",
+    "UntagResourceRequest",
+    "UntagResourceRequestDict",
+    "UntagRoleRequest",
+    "UntagRoleRequestDict",
+    "UntagSamlProviderRequest",
+    "UntagSamlProviderRequestDict",
+    "UntagServerCertificateRequest",
+    "UntagServerCertificateRequestDict",
+    "UntagUserRequest",
+    "UntagUserRequestDict",
+    "UpdateAccessKeyRequest",
+    "UpdateAccessKeyRequestDict",
+    "UpdateAccountPasswordPolicyRequest",
+    "UpdateAccountPasswordPolicyRequestDict",
+    "UpdateAssumeRolePolicyRequest",
+    "UpdateAssumeRolePolicyRequestDict",
+    "UpdateDelegationRequestRequest",
+    "UpdateDelegationRequestRequestDict",
+    "UpdateGroupRequest",
+    "UpdateGroupRequestDict",
+    "UpdateLoginProfileRequest",
+    "UpdateLoginProfileRequestDict",
+    "UpdateOpenIdConnectProviderThumbprintRequest",
+    "UpdateOpenIdConnectProviderThumbprintRequestDict",
+    "UpdateRoleDescriptionRequest",
+    "UpdateRoleDescriptionRequestDict",
+    "UpdateRoleDescriptionResponse",
+    "UpdateRoleDescriptionResponseDict",
+    "UpdateRoleRequest",
+    "UpdateRoleRequestDict",
+    "UpdateSamlProviderRequest",
+    "UpdateSamlProviderRequestDict",
+    "UpdateSamlProviderResponse",
+    "UpdateSamlProviderResponseDict",
+    "UpdateServerCertificateRequest",
+    "UpdateServerCertificateRequestDict",
+    "UpdateServiceSpecificCredentialRequest",
+    "UpdateServiceSpecificCredentialRequestDict",
+    "UpdateSigningCertificateRequest",
+    "UpdateSigningCertificateRequestDict",
+    "UpdateSshPublicKeyRequest",
+    "UpdateSshPublicKeyRequestDict",
+    "UpdateUserRequest",
+    "UpdateUserRequestDict",
+    "UploadServerCertificateRequest",
+    "UploadServerCertificateRequestDict",
+    "UploadServerCertificateResponse",
+    "UploadServerCertificateResponseDict",
+    "UploadSigningCertificateRequest",
+    "UploadSigningCertificateRequestDict",
+    "UploadSigningCertificateResponse",
+    "UploadSigningCertificateResponseDict",
+    "UploadSshPublicKeyRequest",
+    "UploadSshPublicKeyRequestDict",
+    "UploadSshPublicKeyResponse",
+    "UploadSshPublicKeyResponseDict",
+    "User",
+    "UserDetail",
+    "UserDetailDict",
+    "UserDict",
+    "ValidationException",
+    "ValidationExceptionDict",
+    "ValidationExceptionError",
+    "ValidationExceptionErrorDict",
+    "VirtualMfaDevice",
+    "VirtualMfaDeviceDict",
+]
